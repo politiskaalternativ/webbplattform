@@ -4,7 +4,7 @@ En politiskt obunden kunskapsplattform för självständigt politiskt tänkande 
 
 **Från politiska positioner till politiska samtal.**
 
-Målet är inte att vi ska tycka lika, utan att vi bättre ska förstå varför vi tycker olika.
+När vi förstår vår oenighet kan vi prata om det som förenar oss.
 
 **https://politiskaalternativ.se/**
 
