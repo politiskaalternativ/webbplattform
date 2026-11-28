@@ -11,12 +11,12 @@
 .page-hero-inner { max-width: var(--max-w); margin: 0 auto; }
 
 .page-hero h1 {
-  font-size: clamp(3rem, 5vw, 5rem);
+  font-size: var(--text-hero);
   margin: 1rem 0 1.5rem;
 }
 
 .page-lead {
-  font-size: 1.1rem;
+  font-size: var(--text-lead);
   color: var(--muted);
   font-weight: 300;
   max-width: 56ch;
@@ -349,14 +349,14 @@
 }
 
 .compare-card h3 {
-  font-size: 1.1rem;
+  font-size: var(--text-card-title);
   font-weight: 700;
   color: var(--ink);
   margin: 0;
 }
 
 .compare-card p {
-  font-size: 0.9rem;
+  font-size: var(--text-card-body);
   color: var(--muted);
   line-height: 1.65;
   margin: 0;
@@ -402,3 +402,5 @@
   .compass-switcher { width: 100%; }
   .compass-tab { flex: 1; min-width: 0; }
 }
+
+.page-lead { max-width: 62ch; }
