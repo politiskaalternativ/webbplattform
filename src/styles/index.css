@@ -30,7 +30,7 @@
 .hero-left h1 em { font-style: italic; color: var(--accent); }
 
 .hero-lead {
-  font-size: 1.1rem;
+  font-size: var(--text-lead);
   color: var(--muted);
   font-weight: 300;
   max-width: 44ch;
@@ -144,7 +144,7 @@
 .democracy .label::before { background: var(--gold); }
 
 .democracy h2 {
-  font-size: clamp(2rem, 3.5vw, 3.2rem);
+  font-size: var(--text-section);
   color: var(--paper);
   margin: 1rem 0 2.5rem;
 }
@@ -152,7 +152,7 @@
 .prose {
   font-weight: 300;
   color: rgba(245,240,232,0.72);
-  font-size: 1.05rem;
+  font-size: var(--text-body);
   line-height: 1.9;
 }
 .prose p + p { margin-top: 1.3rem; }
@@ -192,7 +192,7 @@
 }
 
 .pillar p {
-  font-size: 0.9rem;
+  font-size: var(--text-body);
   font-weight: 300;
   color: rgba(245,240,232,0.55);
   line-height: 1.7;
@@ -226,7 +226,7 @@
 }
 
 .problems-header h2 {
-  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-size: var(--text-section);
   margin: 1rem 0 1.2rem;
 }
 
@@ -252,7 +252,7 @@
 }
 
 .how-header h2 {
-  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-size: var(--text-section);
   margin-top: 1rem;
 }
 
@@ -289,14 +289,14 @@
 .step:hover .step-rule { background: var(--accent); }
 
 .step h3 {
-  font-size: 1.4rem;
+  font-size: var(--text-card-title);
   font-style: italic;
   font-weight: 400;
   margin-bottom: 0.8rem;
 }
 
 .step p {
-  font-size: 0.95rem;
+  font-size: var(--text-body);
   color: var(--muted);
   font-weight: 300;
   line-height: 1.75;
@@ -315,7 +315,7 @@
 }
 
 .examples-header h2 {
-  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-size: var(--text-section);
   margin-top: 1rem;
 }
 
@@ -356,7 +356,7 @@
 .example-tag {
   display: block;
   font-family: var(--font-mono);
-  font-size: 0.6rem;
+  font-size: var(--text-label);
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--accent);
@@ -382,13 +382,13 @@
 }
 
 .cta-banner h2 {
-  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-size: var(--text-section);
   color: var(--paper);
   margin: 1rem 0 1rem;
 }
 
 .cta-banner p {
-  font-size: 1.05rem;
+  font-size: var(--text-cta-body);
   font-weight: 300;
   color: rgba(245,240,232,0.75);
   margin-bottom: 2.5rem;
@@ -485,7 +485,7 @@
 .chain-arrow { display: block; color: var(--accent); font-size: 1.3rem; line-height: 1.5; }
 .chain-note { max-width: var(--max-w); margin: 1.5rem auto 0; }
 .resource-card { display: block; }
-.resource-card h3 { font-size: 1.45rem; margin-bottom: .7rem; }
+.resource-card h3 { font-size: var(--text-card-title); margin-bottom: .7rem; }
 .resource-card p { color: var(--muted); }
 .cta-banner .label { color: var(--paper); }
 .democracy .pillar p { color: rgba(245,240,232,.76); }
