@@ -9,6 +9,7 @@ Politiska Alternativ är en politiskt obunden kunskapsplattform för självstän
 - /religion.html — religion, makt och demokrati: politiska påverkansformer, institutionella vägval, demokratiska processer, möjliga effektkedjor och öppna reflektionsfrågor.
 - /ekonomi.html — visualisering och jämförelse av grundläggande ekonomiska filosofier.
 - /ideologikarta.html — fyra ideologiska kartor med tolkningsområden. Kartans markörer öppnar samma fördjupning som ideologibiblioteket.
+- /ai.html — AI, makt och pluralism: ägande, kontroll, öppna och slutna modeller, ömsesidig granskning och självständigt tänkande.
 - /verktyg.html — AI-analys: steg-för-steg-process för att skapa en personlig ideologisk AI-instruktion, samt en kopierbar startprompt för Agent Skill-varianten "politisk-analys".
 
 ## Viktiga resurser
