@@ -1,12 +1,17 @@
 # Politiska Alternativ
 
-Ett politiskt neutralt webbverktyg för att utforska, jämföra och förstå politiska ideologier — och för att formulera en personlig ideologisk AI‑instruktion.
+En politiskt obunden kunskapsplattform för självständigt politiskt tänkande och konstruktiva politiska samtal.
+
+**Från politiska positioner till politiska samtal.**
+
+Målet är inte att vi ska tycka lika, utan att vi bättre ska förstå varför vi tycker olika.
 
 **https://politiskaalternativ.se/**
 
 ## Innehåll
 
 - [Vad är det här?](#vad-är-det-här)
+- [Metodologiska principer](#metodologiska-principer)
 - [AI-analysen](#ai-analysen)
 - [Agent Skill](#agent-skill)
 - [Sidorna](#sidorna)
@@ -18,29 +23,46 @@ Ett politiskt neutralt webbverktyg för att utforska, jämföra och förstå pol
 
 ## Vad är det här?
 
-I ett komplext samhälle räcker det inte att bara ha åsikter — det hjälper att förstå
-*varför* man tycker som man gör, och vad ens ståndpunkter faktiskt leder till i praktiken.
+Politiska Alternativ vill skapa förutsättningar för samtal där idéer bedöms utifrån sitt innehåll snarare än sin politiska tillhörighet. Plattformen erbjuder kunskap och analysverktyg för att förstå politiska perspektiv, pröva egna antaganden och utveckla självständigt politiskt omdöme.
 
-Politiska Alternativ är byggt för att göra tre saker enklare:
+### Bortom politiska skiljelinjer
 
-1. **Förstå** hur olika ideologier fungerar i praktiken — deras kärnprinciper, styrkor,
-   svagheter och effektkedjor — och hur de omsätts i mobilisering och makt genom olika
-   politiska strategier.
-2. **Jämföra** ideologier och strategier mot varandra utifrån samma ramverk, istället för
-   lösryckta påståenden.
-3. **Formulera** sin egen ideologiska grundsyn och omvandla den till en personlig
-   AI‑instruktion, som sedan kan användas för att analysera nyheter, debattinlägg och
-   politiska förslag.
+Den traditionella höger–vänsterskalan har ett historiskt och analytiskt värde, men kan inte ensam beskriva dagens komplexa politiska landskap. Människor som skiljer sig åt i vissa frågor kan samtidigt dela grundläggande värderingar och synsätt i andra.
 
-Sajten är statisk — det finns ingen inloggning, inget konto och ingen AI inbyggd på
-sajten själv. Istället är den ett *verktyg för att förbereda* en AI-analys: du bläddrar,
-jämför och läser på sajten, och tar sedan med dig en färdig instruktion till en AI-tjänst
-du redan använder (Claude, ChatGPT eller liknande) — eller en portabel skill till din
-AI-kodningsagent.
+Fler dimensioner synliggör både samsyn och skillnader. Genom att synliggöra denna komplexitet kan vi motverka låsta politiska positioner och skapa bättre förutsättningar för samtal, reflektion och gemensamt resonerande. Meningsskiljaktigheter behöver inte utgöra ett hinder för förståelse.
+
+Ideologier och politiska kartor används därför som analytiska verktyg, inte som facit för människors politiska identitet.
+
+### Från intention till konsekvens
+
+Politiska åtgärder kan verka direkt eller genom förändrade incitament, beteenden och institutionella förutsättningar. En jämförelse som enbart fokuserar på första ordningens effekter riskerar att ge direktverkande åtgärder ett kommunikativt försteg och förbise både indirekt nytta och oavsiktliga följder.
+
+Alternativ ska därför analyseras med jämförbart djup, utifrån sina förändringsmekanismer, förutsättningar, kostnader, målkonflikter och möjliga konsekvenser i flera led. Längre effektkedjor är inte i sig bättre; varje kausalt led behöver prövas mot belägg och osäkerhet. Effektordning är inte heller detsamma som tidshorisont.
+
+### Kunskap som grund för samtal
+
+Biblioteket, de ekonomiska filosofierna, de politiska strategierna och kartorna ger olika ingångar till politisk förståelse. AI-verktygen stödjer fördjupning och analys. Syftet är inte att användaren ska välja en politisk identitet eller ändra åsikt, utan att utveckla förmågan att förstå, jämföra och pröva resonemang.
+
+Sajten är statisk, utan inloggning, konton eller inbyggd AI. Användaren kan ta med sig en färdig instruktion till en extern AI-tjänst (Claude, ChatGPT eller liknande) eller en portabel skill till sin AI-kodningsagent.
+
+## Metodologiska principer
+
+Den nya inriktningen bygger på sex kompletterande principer:
+
+| Princip | Innebörd |
+|---|---|
+| Transparens | Synliggör värderingar, antaganden och utgångspunkter. |
+| Konsekvens | Pröva om principer och slutsatser är logiskt förenliga. |
+| Jämförbarhet | Analysera alternativ enligt jämförbara kriterier, tidsperspektiv och analysdjup. |
+| Systemtänkande | Undersök mekanismer, återkopplingar och direkta och indirekta effekter. |
+| Intellektuell öppenhet | Pröva egna antaganden och förstå alternativa perspektiv på deras egna villkor. |
+| Framsyn | Utforska möjliga framtider och hur lösningar fungerar under förändrade förutsättningar. |
+
+Skilj mellan värderingar, empiriska påståenden och prognoser. Redovisa osäkerhet och relevanta belägg. Politisk neutralitet innebär inte att alla faktapåståenden är lika väl underbyggda.
 
 ## AI-analysen
 
-Kärnan i verktyget är sidan [AI-analys](https://politiskaalternativ.se/verktyg.html). Du
+Ett befintligt specialiserat verktyg finns på sidan [AI-analys](https://politiskaalternativ.se/verktyg.html). Du
 kopierar en färdig, förskriven instruktion och klistrar in den som ditt första meddelande
 i valfri AI-tjänst. Instruktionen talar sedan om för AI:n hur den ska svara varje gång du
 anger en ideologi (t.ex. "liberalism" eller "konservatism").
@@ -51,7 +73,7 @@ Instruktionen ber AI:n leverera analysen i sex fasta delar:
 2. **Politisk position** — placering på tre axlar (Ekonomi: stat↔marknad, Frihet:
    libertariansk↔auktoritär, Kultur: progressiv↔konservativ) på en skala −10 till +10.
 3. **Styrkor och svagheter** — analyserade som **effektkedjor i tre led**: första ordningens
-   (direkta, avsedda), andra ordningens (indirekta följdeffekter) och tredje ordningens
+   (direkta, avsedda eller oavsedda), andra ordningens (indirekta följdeffekter) och tredje ordningens
    (långsiktiga, strukturella) konsekvenser.
 4. **Kritik från fyra håll** — invändningar från vänster, höger, frihetligt och auktoritärt
    perspektiv, presenterade sakligt på sina egna villkor.
@@ -76,7 +98,7 @@ tre led och en ekonomisk jämförelse. Användaren klistrar oftast in en länk t
 ska granskas, annars texten direkt.
 
 Skillen duplicerar ingen data — den hämtar `ideologies.js`, `strategies.js` och
-`principles.json` live från detta repo vid varje analys, så den kan aldrig hamna i
+`principles.json` live från detta repo vid varje analys, vilket minskar risken för att den hamnar i
 otakt med sajtens innehåll. Källan finns i
 [`skills/politisk-analys/`](skills/politisk-analys/), och en kopierbar
 startprompt finns längst ned på [AI-analys-sidan](https://politiskaalternativ.se/verktyg.html).
@@ -85,24 +107,22 @@ startprompt finns längst ned på [AI-analys-sidan](https://politiskaalternativ.
 
 | Sida | Beskrivning |
 |------|-------------|
-| [Start](https://politiskaalternativ.se/) | Introduktion till varför ideologi spelar roll för demokratiskt tänkande, samt interaktiva problemkort som visar "samma samhällsproblem, olika ideologiska svar" — med motargument mellan ideologierna. |
+| [Start](https://politiskaalternativ.se/) | Befintlig introduktion och interaktiva problemkort. Planerad omarbetning: flerdimensionellt politiskt tänkande, konstruktiva samtal, förändringsmekanismer och metodologiska principer. |
 | [AI-analys](https://politiskaalternativ.se/verktyg.html) | Steg-för-steg-process för att kopiera in och använda den personliga ideologiska AI-instruktionen (se ovan), samt en kopierbar startprompt för Agent Skill-varianten som riktar sig mot AI-kodningsagenter. |
 | [Bibliotek](https://politiskaalternativ.se/bibliotek.html) | Referensbibliotek med 12 klassiska ideologier i jämförbar struktur (kärnprinciper, tänkare, inre spänningar), filtrerbart på teman som frihet, jämlikhet, ordning och hållbarhet. |
 | [Strategier](https://politiskaalternativ.se/strategier.html) | 9 politiska strategier (populism, polarisering, klasspolitik, nationalism, identitetspolitik, teknokrati, triangulering, ledarpersonalisering, klientelism) i jämförbar struktur — mål, mobilisering, makttaktik och effektkedjor — med ett vägvalsdiagram som visar hur samma strategi kan leda till demokratisk förnyelse eller demokratisk tillbakagång beroende på hur den praktiseras. |
 | [Ekonomi](https://politiskaalternativ.se/ekonomi.html) | Visualisering och jämförelse av grundläggande ekonomiska filosofier, från planekonomi till fri marknad. |
-| [Kartor](https://politiskaalternativ.se/ideologikarta.html) | Ideologier placerade på fyra etablerade politiska kompasser: Politisk kompass, Nolan-diagrammet, GAL–TAN och den kulturella kartan (Inglehart–Welzel). |
+| [Kartor](https://politiskaalternativ.se/ideologikarta.html) | Fyra etablerade modeller för politiska likheter och skillnader (analytiska förenklingar, inte identiteter): Politisk kompass, Nolan-diagrammet, GAL–TAN och den kulturella kartan (Inglehart–Welzel). |
 
 ## Varför politisk neutralitet
 
-Sajtens röda tråd är att presentera ideologier och strategier *på deras egna villkor* —
-utan att ta ställning för eller emot någon av dem. Samma ramverk (samma axlar, samma
-effektkedjeanalys, samma kritik-struktur) används genomgående, så att jämförelser blir
-rättvisa istället för retoriska. Strategisidan är medvetet konstruerad så att ingen
-strategi framställs som automatiskt auktoritär — istället visas de vägval och
-institutionella villkor som avgör om en strategi stärker eller undergräver demokratin.
-Tanken är att en tydligare förståelse för hur olika perspektiv och metoder hänger ihop
-gör det lättare att delta i en demokratisk debatt på riktigt, snarare än att fastna i en
-kamp om makt och tillhörighet.
+Plattformen är politiskt obunden och ska inte bedriva opinionsbildning eller gynna någon ideologi. Perspektiv ska beskrivas på sina egna villkor och granskas med jämförbara krav på logik, belägg och konsekvensanalys.
+
+Neutraliteten omfattar även presentationsmetoden: politiska etiketter får inte ersätta sakliga resonemang, och korta effektkedjor får inte automatiskt framstå som mer övertygande än indirekta förändringsmekanismer. Samtidigt ska osäkerheter i längre effektkedjor synliggöras.
+
+Strategisidan visar hur institutionella villkor och vägval kan påverka demokratisk utveckling. Politiska kartor används för att förstå olika konfliktlinjer och deras begränsningar, inte för att låsa människor vid positioner.
+
+Framgång handlar om fördjupad förståelse och bättre förutsättningar för samtal, inte om att användaren byter politisk uppfattning eller uppnår politisk enighet.
 
 ## Data och källor
 
@@ -135,6 +155,11 @@ för arkitekturbeslut och en guide till att lägga till ideologier, strategier e
 
 ## Fortsatt utveckling
 
+Den nya inriktningen är beslutad som grund för vidareutveckling. Den omarbetade startsidan finns i en lokal testprototyp och är ännu inte publicerad i detta repo. Befintliga undersidor och AI-verktyg bevaras i första etappen.
+
+- Omarbeta startsidan kring politiska samtal, flerdimensionell förståelse och de sex metodologiska principerna.
+- Ersätt problemkortens kortfattade ideologiska svar på startsidan med pedagogiska illustrationer av direkta och indirekta förändringsmekanismer.
+- Förtydliga på sikt kartornas begränsningar och komplettera AI-analysen med perspektivprövning, antagandeprövning och framsyn.
 - Skapa och exportera personliga AI-instruktioner
 - Flerspråkstöd (engelska)
 
