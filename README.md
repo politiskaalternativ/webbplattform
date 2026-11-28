@@ -107,12 +107,12 @@ startprompt finns längst ned på [AI-analys-sidan](https://politiskaalternativ.
 | Sida | Beskrivning |
 |------|-------------|
 | [Start](https://politiskaalternativ.se/) | Introduktion till flerdimensionellt politiskt tänkande, konstruktiva samtal, förändringsmekanismer och sex metodologiska principer. Jämförelsen visar en skala per dimension och avsnittet Fördjupning leder till ideologibiblioteket. |
-| [AI-analys](https://politiskaalternativ.se/verktyg.html) | Steg-för-steg-process för att kopiera in och använda den personliga ideologiska AI-instruktionen (se ovan), samt en kopierbar startprompt för Agent Skill-varianten som riktar sig mot AI-kodningsagenter. |
 | [Bibliotek](https://politiskaalternativ.se/bibliotek.html) | Referensbibliotek med 12 klassiska ideologier i jämförbar struktur (kärnprinciper, tänkare, inre spänningar), filtrerbart på teman som frihet, jämlikhet, ordning och hållbarhet. |
 | [Strategier](https://politiskaalternativ.se/strategier.html) | 9 politiska strategier (populism, polarisering, klasspolitik, nationalism, identitetspolitik, teknokrati, triangulering, ledarpersonalisering, klientelism) i jämförbar struktur — mål, mobilisering, makttaktik och effektkedjor — med ett vägvalsdiagram som visar hur samma strategi kan leda till demokratisk förnyelse eller demokratisk tillbakagång beroende på hur den praktiseras. |
 | [Religion](https://politiskaalternativ.se/religion.html) | Religion, makt och demokrati: politiska påverkansformer, institutionella dimensioner, demokratiska processer, effektkedjor och öppna reflektionsfrågor. |
 | [Ekonomi](https://politiskaalternativ.se/ekonomi.html) | Visualisering och jämförelse av grundläggande ekonomiska filosofier, från planekonomi till fri marknad. |
 | [Kartor](https://politiskaalternativ.se/ideologikarta.html) | Fyra modeller för politiska likheter och skillnader. Klick på en ideologis tolkningsområde, mittpunkt eller namn öppnar samma fördjupning som i biblioteket. |
+| [AI-analys](https://politiskaalternativ.se/verktyg.html) | Steg-för-steg-process för att kopiera in och använda den personliga ideologiska AI-instruktionen (se ovan), samt en kopierbar startprompt för Agent Skill-varianten som riktar sig mot AI-kodningsagenter. |
 
 ## Varför politisk neutralitet
 
