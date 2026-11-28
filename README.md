@@ -62,6 +62,8 @@ Skilj mellan värderingar, empiriska påståenden och prognoser. Redovisa osäke
 
 ## AI-analysen
 
+Sex valfria analyslägen kompletterar ideologiutforskaren: sakfrågeanalys, perspektivprövning, antagandeprövning, samsyn och skillnader, konstruktiva samtal och framsyn. De kan användas separat eller kombineras utan obligatorisk ordning. Gemensam metod och lägesinstruktioner finns i [analyslagen.md](docs/ai/analyslagen.md). Scenarier är inte prognoser; politiska slutsatser lämnas till användaren.
+
 Ett befintligt specialiserat verktyg finns på sidan [AI-analys](https://politiskaalternativ.se/verktyg.html). Du
 kopierar en färdig, förskriven instruktion och klistrar in den som ditt första meddelande
 i valfri AI-tjänst. Instruktionen talar sedan om för AI:n hur den ska svara varje gång du
@@ -113,7 +115,7 @@ startprompt finns längst ned på [AI-analys-sidan](https://politiskaalternativ.
 | [Ekonomi](https://politiskaalternativ.se/ekonomi.html) | Visualisering och jämförelse av grundläggande ekonomiska filosofier, från planekonomi till fri marknad. |
 | [Kartor](https://politiskaalternativ.se/ideologikarta.html) | Fyra modeller för politiska likheter och skillnader. Klick på en ideologis tolkningsområde, mittpunkt eller namn öppnar samma fördjupning som i biblioteket. |
 | [AI och makt](https://politiskaalternativ.se/ai.html) | AI, ägande, kontroll, pluralism och ömsesidig granskning av modeller, med öppna reflektionsfrågor. |
-| [AI-analys](https://politiskaalternativ.se/verktyg.html) | Steg-för-steg-process för att kopiera in och använda den personliga ideologiska AI-instruktionen (se ovan), samt en kopierbar startprompt för Agent Skill-varianten som riktar sig mot AI-kodningsagenter. |
+| [AI-analys](https://politiskaalternativ.se/verktyg.html) | Sex kompletterande analyslägen samt steg-för-steg-process för att kopiera in och använda den personliga ideologiska AI-instruktionen (se ovan), samt en kopierbar startprompt för Agent Skill-varianten som riktar sig mot AI-kodningsagenter. |
 
 ## Varför politisk neutralitet
 
@@ -156,7 +158,7 @@ för arkitekturbeslut och en guide till att lägga till ideologier, strategier e
 
 ## Fortsatt utveckling
 
-- Förtydliga på sikt kartornas begränsningar och komplettera AI-analysen med perspektivprövning, antagandeprövning och framsyn.
+- Förtydliga på sikt kartornas begränsningar och vidareutvärdera AI-analysens sex kompletterande analyslägen.
 - Skapa och exportera personliga AI-instruktioner
 - Flerspråkstöd (engelska)
 
