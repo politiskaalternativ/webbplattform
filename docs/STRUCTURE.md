@@ -97,7 +97,10 @@ Page hero + filter → Ideologigrid → Detaljpanel (slide-in) → Jämför-CTA
 Page hero + filter → Strategigrid → Detaljpanel (slide-in): mål, mobilisering,
 makttaktik, effektkedjor i tre led, vägvalsdiagram (demokratisk/auktoritär bana
 + avgörande villkor), varningssignaler, historiska exempel, relaterade strategier
-→ Nästa steg-CTA (till ekonomi.html)
+→ Nästa steg-CTA (till religion.html)
+
+### religion.html
+Page hero → Tre dimensioner → Institutionella modeller → Interaktiva dilemman utan förvalda svar → Effektkedjor → Nästa steg-CTA (till ekonomi.html). Redaktionella metodanteckningar finns i HTML-källan.
 
 ### ekonomi.html
 Page hero + filter → Spektrumbar → Filosofigrid → Detaljpanel (slide-in, dp-*-konvention):
