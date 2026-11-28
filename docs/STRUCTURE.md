@@ -7,6 +7,16 @@ Projektet är medvetet byggt utan bundler eller ramverk. Motivet:
 - Inga dependencies att underhålla (utöver `serve` för lokal körning)
 - Enkel att förstå och modifiera
 
+### Versionsmärkning av startsidans CSS
+
+När `src/styles/index.css` ändras ska länken till stilmallen i `index.html` uppdateras i samma commit. Då hämtar webbläsaren den nya stilmallen även om den har sparat den gamla i sin cache.
+
+Kör följande från repots rot efter den sista CSS-ändringen och använd resultatet som värde på `v` i `src/styles/index.css?v=…`. Värdet är de första tolv tecknen i filens SHA-256.
+
+```sh
+sha256sum src/styles/index.css | cut -c1-12
+```
+
 ### ES Modules
 
 JS är uppdelad i moduler (`shell.js`, `ideologies.js`, `strategies.js`, `economics.js`,
