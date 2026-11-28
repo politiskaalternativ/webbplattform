@@ -1,7 +1,7 @@
 {
   "_meta": {
     "version": "1.0",
-    "description": "Politiska grundprinciper knutna till tre analytiska axlar. Varje axel täcker -10 till +10 utan luckor. Används för att positionera ideologier och driva avvägningswidgeten.",
+    "description": "Politiska grundprinciper knutna till tre analytiska axlar. Varje axel täcker -10 till +10 utan luckor. Referensramverk för att beskriva och jämföra ideologiska positioner.",
     "axes": {
       "ekonomi": {
         "label": "Ekonomi",

@@ -42,11 +42,13 @@ Var återhållsam även när ett mönster finns: en enskild text är sällan til
 
 ## 4. Effektkedjor i tre led
 
-För det som förespråkas eller beskrivs i texten, identifiera minst en styrka och en risk/svaghet per led — men bara där texten faktiskt förespråkar eller beskriver något med rimligt tydliga konsekvenser:
+För det som förespråkas eller beskrivs i texten, beskriv möjliga styrkor och risker i varje led där underlaget räcker. Ange vilka antaganden som kopplar ihop leden och vilka grupper som berörs.
 
-- **Första ordningens effekter** — direkta, avsedda konsekvenser
+- **Första ordningens effekter** — direkta konsekvenser, avsedda eller oavsedda
 - **Andra ordningens effekter** — indirekta följdeffekter av de direkta
-- **Tredje ordningens effekter** — långsiktiga, strukturella eller systemiska konsekvenser
+- **Tredje ordningens effekter** — följdeffekter av andra ordningens effekter, exempelvis förändringar i hur ett system fungerar
+
+Ange tidshorisonten separat när den är relevant.
 
 Om ett led saknar rimligt underlag i texten: skriv "ej tillämpligt / otillräckligt underlag" för det ledet istället för att spekulera fram en styrka/risk.
 

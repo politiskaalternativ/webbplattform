@@ -1,6 +1,6 @@
 # Snabb granskning av webbplatsen
 
-Datum: 2026-03-13
+Historisk kontroll av webbplatsen från 2026-03-13, före omläggningen av startsidan.
 
 ## Vad som kontrollerades
 - Start av lokal server med `python3 -m http.server 8080`.

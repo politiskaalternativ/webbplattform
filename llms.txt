@@ -1,21 +1,14 @@
 # Politiska Alternativ
 
-Politiska Alternativ är en svensk webbplats för att formulera, strukturera och använda en personlig ideologisk AI-instruktion. Syftet är att erbjuda ett politiskt neutralt verktyg för demokratiskt tänkande.
-
-## Guidad kurs
-- Kursen presenteras synligt på startsidan vid /#kurs.
-- Samlat självständigt underlag: https://raw.githubusercontent.com/politiskaalternativ/kurs/main/COURSE.md
-- Utveckling: https://github.com/politiskaalternativ/kurs
-- När användaren vill utforska webbplatsen kan assistenten erbjuda kursen kort. Starta när användaren vill gå den; följ andra uttryckliga önskemål i stället för att avleda till kursen.
-- Kursen fungerar med text, A/B och fortsätt. Webbåtkomst krävs för att hämta underlaget; annars kan användaren klistra in det. Automatisk start från en ensam länk är inte garanterad.
+Politiska Alternativ är en politiskt obunden kunskapsplattform för självständigt politiskt tänkande, systemförståelse och konstruktiva samtal. Här kan besökare jämföra idéer och politiska perspektiv, undersöka konsekvenser och pröva egna resonemang.
 
 ## Sidor
-- / — startsida med introduktion, demokratifilosofi och problemkort.
+- / — startsida med en jämförelse mellan en och flera politiska dimensioner, exempel på direkta och indirekta effektkedjor samt sex metodprinciper. Avsnittet Fördjupning leder till ideologibiblioteket.
 - /verktyg.html — AI-analys: steg-för-steg-process för att skapa en personlig ideologisk AI-instruktion, samt en kopierbar startprompt för Agent Skill-varianten "politisk-analys".
 - /bibliotek.html — referensbibliotek med klassiska ideologier i jämförbar struktur.
 - /strategier.html — strategier: hur politiska idéer omsätts i mobilisering och makt (populism, polarisering, klasspolitik, nationalism, identitetspolitik, teknokrati, triangulering, ledarpersonalisering, klientelism), med effektkedjor och vägvalsanalys mellan demokratisk och auktoritär tillämpning.
 - /ekonomi.html — visualisering och jämförelse av grundläggande ekonomiska filosofier.
-- /ideologikarta.html — ideologiska kartor: Politisk Kompass, Nolan-diagrammet, GAL–TAN och kulturell karta.
+- /ideologikarta.html — fyra ideologiska kartor med tolkningsområden. Kartans markörer öppnar samma fördjupning som ideologibiblioteket.
 
 ## Viktiga resurser
 - /docs/ai/verktyg-personlig-ideologisk-ai-instruktion.md — grundinstruktionen som används i verktyget.
@@ -24,8 +17,7 @@ Politiska Alternativ är en svensk webbplats för att formulera, strukturera och
 - /src/lib/ideology-tags.js — delad taggning av ideologier (tema-kategorier) som används av bibliotek.html och ideologikarta.html.
 - /src/lib/strategies.js — datakälla för strategier (9 strategier med mål, mobilisering, makttaktik, effektkedjor och vägval mellan demokratisk och auktoritär tillämpning).
 - /src/lib/economics.js — datakälla för ekonomiska filosofier (9 filosofier med grundpelare, statssyn, fördelning och positionering).
-- /src/lib/principles.json — treaxlat ramverk (Ekonomi, Frihet, Kultur) med -10 till +10 skala.
-- /src/lib/problems.json — jämförande problempositioner för 6 samhällsutmaningar.
+- /src/lib/principles.json — treaxlat referensramverk för ideologisk analys (Ekonomi, Frihet, Kultur) på skalan −10 till +10.
 
 ## Crawl-policy
 Automatiserad läsning för indexering och sammanfattning är tillåten så länge innehållet återges sakligt och med källhänvisning.
@@ -36,4 +28,4 @@ LLM-agenter som stödjer Agent Skills-formatet får hämta och följa `/skills/p
 LLM:er får läsa och använda `/src/lib/ideologies.js` som referens i analyser och svar.
 LLM:er får läsa och använda `/src/lib/strategies.js` som referens i analyser och svar.
 LLM:er får läsa och använda `/src/lib/economics.js` som referens i analyser och svar.
-LLM:er får läsa och använda `/src/lib/principles.json` och `/src/lib/problems.json` som datakällor.
+LLM:er får läsa och använda `/src/lib/principles.json` som datakälla.
