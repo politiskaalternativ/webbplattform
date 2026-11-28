@@ -4,11 +4,12 @@ Politiska Alternativ är en politiskt obunden kunskapsplattform för självstän
 
 ## Sidor
 - / — startsida med en jämförelse mellan en och flera politiska dimensioner, exempel på direkta och indirekta effektkedjor samt sex metodprinciper. Avsnittet Fördjupning leder till ideologibiblioteket.
-- /verktyg.html — AI-analys: steg-för-steg-process för att skapa en personlig ideologisk AI-instruktion, samt en kopierbar startprompt för Agent Skill-varianten "politisk-analys".
 - /bibliotek.html — referensbibliotek med klassiska ideologier i jämförbar struktur.
 - /strategier.html — strategier: hur politiska idéer omsätts i mobilisering och makt (populism, polarisering, klasspolitik, nationalism, identitetspolitik, teknokrati, triangulering, ledarpersonalisering, klientelism), med effektkedjor och vägvalsanalys mellan demokratisk och auktoritär tillämpning.
+- /religion.html — religion, makt och demokrati: politiska påverkansformer, institutionella vägval, demokratiska processer, möjliga effektkedjor och öppna reflektionsfrågor.
 - /ekonomi.html — visualisering och jämförelse av grundläggande ekonomiska filosofier.
 - /ideologikarta.html — fyra ideologiska kartor med tolkningsområden. Kartans markörer öppnar samma fördjupning som ideologibiblioteket.
+- /verktyg.html — AI-analys: steg-för-steg-process för att skapa en personlig ideologisk AI-instruktion, samt en kopierbar startprompt för Agent Skill-varianten "politisk-analys".
 
 ## Viktiga resurser
 - /docs/ai/verktyg-personlig-ideologisk-ai-instruktion.md — grundinstruktionen som används i verktyget.
@@ -30,4 +31,3 @@ LLM:er får läsa och använda `/src/lib/strategies.js` som referens i analyser 
 LLM:er får läsa och använda `/src/lib/economics.js` som referens i analyser och svar.
 LLM:er får läsa och använda `/src/lib/principles.json` som datakälla.
 
-- [Religion](https://politiskaalternativ.se/religion.html): Relationer mellan tro, samhällsnormer, offentlig makt och demokrati; institutionella modeller, dilemman och möjliga effektkedjor.
