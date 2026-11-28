@@ -297,6 +297,11 @@ hr.rule {
 }
 
 /* ── Responsive ── */
+@media (min-width: 901px) and (max-width: 1250px) {
+  .site-nav { padding-inline: 1.5rem; }
+  .nav-links { gap: 1.15rem; }
+}
+
 @media (max-width: 900px) {
   :root { --gutter: var(--gutter-sm); }
 
