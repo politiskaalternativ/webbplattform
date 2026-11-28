@@ -31,7 +31,7 @@ Nav och footer renderas centralt av `src/components/shell.js`. Varje sida anropa
 - `src/lib/economics.js` — ekonomiska filosofier för ekonomisidan: grundpelare,
   statssyn, fördelning, positionering och intern kritik.
 - `src/lib/principles.json` — treaxligt ramverk (Ekonomi, Frihet, Kultur), -10 till +10.
-- `src/lib/problems.json` — problempositioner som driver problemkorten på startsidan.
+- `src/lib/problems.json` — bevarad datakälla för tidigare problemkort; används inte på den nya startsidan.
 
 Not: `principles.json`, `ideologikarta.html`s kompasskoordinater, `economics.js`s
 positioneringsaxlar och `problems.json`s axisPos är fyra medvetet oberoende system för
@@ -76,7 +76,7 @@ länkar annars bryts.
 ## Sidstruktur
 
 ### index.html
-Hero → Demokratins filosofi (mörk) → Problemkort (datadrivet) → Hur det fungerar → Exempel → CTA
+Hero → Flerdimensionell jämförelse (fyra fiktiva personer) → Bortom politiska skiljelinjer → Effektkedjor → Sex metodprinciper → Kunskapsområden → AI-reflektion → CTA
 
 ### bibliotek.html
 Page hero + filter → Ideologigrid → Detaljpanel (slide-in) → Jämför-CTA
