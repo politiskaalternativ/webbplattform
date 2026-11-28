@@ -428,8 +428,8 @@
 .person-3 { --person-color: #76547d; }
 .person-key, .person { display: inline-grid; place-items: center; background: var(--person-color); color: #fff; font-family: var(--font-mono); font-size: .72rem; font-weight: 500; width: 1.45rem; height: 1.45rem; border-radius: 50%; }
 .compare-controls { gap: .5rem; }
-.compare-controls button { border: 1px solid var(--rule-dark); background: transparent; color: var(--ink); font-family: var(--font-mono); font-size: .72rem; padding: .65rem 1rem; min-height: 44px; cursor: pointer; }
-.compare-controls button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.compare-controls label { border: 1px solid var(--rule-dark); background: transparent; color: var(--ink); font-family: var(--font-mono); font-size: .72rem; padding: .65rem 1rem; min-height: 44px; cursor: pointer; }
+#model-single:checked ~ .compare-controls label[for="model-single"], #model-multi:checked ~ .compare-controls label[for="model-multi"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .compare-axis { padding: .9rem 0 1.2rem; border-bottom: 1px solid var(--rule); margin-bottom: 1rem; }
 .compare-axis h3 { font-size: 1.15rem; margin-bottom: .65rem; font-weight: 600; }
 .axis-ends { display: flex; justify-content: space-between; gap: 1rem; font-family: var(--font-mono); font-size: .72rem; color: var(--ink); }
@@ -476,10 +476,18 @@
   .hero .btn, .cta-banner .btn { padding: .8rem 1rem; max-width: 100%; }
   .chain-grid { grid-template-columns: minmax(0,1fr); }
   .compare-legend { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .5rem; }
-  .compare-controls button { flex: 1 1 100%; }
+  .compare-controls label { flex: 1 1 100%; }
   .axis-ends { font-size: .65rem; }
   .example-card { padding: 1.3rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   .page-wrap *, .page-wrap *::before, .page-wrap *::after { animation: none !important; transition: none !important; }
 }
+
+/* Native radio controls: the comparison works without page scripts. */
+.compare-switch { border: 0; padding: 0; margin: 0; min-inline-size: 0; position: relative; }
+.compare-radio, .compare-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+.compare-controls label { display: flex; align-items: center; justify-content: center; touch-action: manipulation; }
+#model-single:focus-visible ~ .compare-controls label[for="model-single"],
+#model-multi:focus-visible ~ .compare-controls label[for="model-multi"] { outline: 2px solid var(--accent); outline-offset: 3px; }
+#model-single:checked ~ #multi, #model-multi:checked ~ #single { display: none; }
