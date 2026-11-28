@@ -23,10 +23,6 @@
 @media(max-width:900px){.page-hero{padding:3rem 1.5rem 2.5rem}.religion-section{padding:3rem 1.5rem}.religion-grid,.religion-grid.two{grid-template-columns:1fr}.religion-card{padding:1.3rem}.compare-banner{padding:4rem 1.5rem}}
 
 .hero-question{max-width:65ch;margin-top:1.6rem;padding-top:1.4rem;border-top:1px solid var(--rule);font-size:clamp(1.45rem,2.5vw,2rem);font-style:italic;line-height:1.35;color:var(--ink)}
-.landscape{margin:1.7rem 0;width:100%;max-width:440px;border:1px solid var(--rule);background:var(--paper);padding:1.5rem}
-.landscape svg{display:block;width:100%;max-width:360px;height:auto;margin:auto;font-family:var(--font-serif)}
-.landscape figcaption{font-size:.9rem;color:var(--muted);max-width:60ch;margin:1rem auto 0}
 .reflection-questions{max-width:75ch;border-left:2px solid var(--accent);padding:.25rem 1.2rem;margin-top:1.5rem}
 .reflection-questions p{font-size:1.15rem;color:var(--ink);line-height:1.55}
 .reflection-questions p+p{margin-top:1rem}
-@media(max-width:600px){.landscape{padding:.75rem}}
