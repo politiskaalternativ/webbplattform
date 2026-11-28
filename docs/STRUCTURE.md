@@ -30,7 +30,9 @@ Nav och footer renderas centralt av `src/components/shell.js`. Varje sida anropa
 
 ### Datadrivet innehåll
 
-- `src/lib/ideologies.js` — ideologier för biblioteket.
+- `src/lib/ideologies.js` — gemensam data för biblioteket och kartorna.
+- `src/components/ideology-detail.js` — gemensam fördjupning för biblioteket och kartorna.
+- `src/components/ideology-uncertainty.js` — radier för kartornas tolkningsområden.
 - `src/lib/ideology-tags.js` — delad taggning av ideologier (tema-kategorier och
   tagMap) som används av både `bibliotek.html` och `ideologikarta.html`. Håll den i
   synk med `ideologies.js` — tas en ideologi bort därifrån ska den tas bort härifrån
@@ -86,7 +88,7 @@ länkar annars bryts.
 ## Sidstruktur
 
 ### index.html
-Hero → Flerdimensionell jämförelse (fyra fiktiva personer) → Bortom politiska skiljelinjer → Effektkedjor → Sex metodprinciper → Kunskapsområden → AI-reflektion → CTA
+Hero → Jämförelse av fyra fiktiva personer (en linje per dimension) → Bortom politiska skiljelinjer → Effektkedjor → Sex metodprinciper → Kunskapsområden → AI-reflektion → Fördjupning (till bibliotek.html)
 
 ### bibliotek.html
 Page hero + filter → Ideologigrid → Detaljpanel (slide-in) → Jämför-CTA
@@ -104,7 +106,8 @@ kritik & spänningar, kanoniska tänkare → Jämförelsetabell → Nästa steg-
 ideologikarta.html)
 
 ### ideologikarta.html
-Ideologiska kartor: Politisk kompass, Nolan-diagram, GAL–TAN och kulturell karta
+Politisk kompass, Nolan-diagram, GAL–TAN och kulturell karta med temafilter.
+En ideologis yta, mittpunkt och namn öppnar en gemensam detaljpanel med biblioteket.
 
 ### verktyg.html
 Page hero → Process (steg med kopierbar AI-instruktion) → AI-tjänster →
@@ -115,12 +118,14 @@ Agent Skill (kopierbar startprompt för AI-kodningsagenter) → FAQ (mörk)
 ### Lägga till en ideologi
 Redigera `src/lib/ideologies.js` och lägg till ett objekt enligt befintligt schema.
 Lägg även till ID:t i `tagMap` i `src/lib/ideology-tags.js` (delas av bibliotek.html
-och ideologikarta.html — en enda plats att uppdatera).
+och ideologikarta.html). Om ideologin ska visas på en karta, lägg till en
+representativ position under kartans `positions` i `ideologikarta.html` och
+tillhörande radier i `src/components/ideology-uncertainty.js`.
 
 ### Lägga till en strategi
 Redigera `src/lib/strategies.js` och lägg till ett objekt enligt befintligt schema
 (mål, mobilisering, makttaktik, effektkedjor, vägval, varningssignaler, exempel,
-relaterade, color). Lägg även till ID:t i `tagMap` i `strategier.html`.
+relaterade, color). Lägg till strategins ID och teman i `tagMap` i `strategier.html` så att den visas i rätt filter.
 
 ### Lägga till en ekonomisk filosofi
 Redigera `src/lib/economics.js` och lägg till ett objekt enligt befintligt schema

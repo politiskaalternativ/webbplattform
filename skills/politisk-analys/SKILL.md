@@ -46,7 +46,7 @@ Se [references/kalldata.md](references/kalldata.md) för schema och hur fälten 
 
 - **Politisk neutralitet** — kritisera resonemang och retorik, inte avsändarens person, motiv eller karaktär.
 - **Fakta skilt från tolkning** — markera tydligt när en slutsats är en tolkning snarare än ett direkt citat eller en verifierbar uppgift.
-- **Effektkedjor, inte ytliga slutsatser** — första ordningens (direkta), andra ordningens (indirekta) och tredje ordningens (strukturella/långsiktiga) effekter ska hållas isär.
+- **Effektkedjor** — skilj direkta effekter från konsekvenser i andra och tredje led. Redovisa tidshorisonten separat när den är relevant.
 - **Ingen strategi eller metod "leder automatiskt" till något** — sajtens metodik (se `strategies.js` och [references/metoder.md](references/metoder.md)) beskriver vägval, avgörande villkor och varningssignaler, aldrig deterministiska utfall. En populistisk retorik eller en enskild metod är t.ex. inte i sig ett bevis på auktoritära avsikter.
 - **Epistemisk ärlighet** — ange uttryckligen vad som är osäkert, obekräftat eller kan tolkas på fler sätt. Gissa inte fram fakta eller exempel du inte kan stå för.
 - **Belägg i texten** — varje slutsats ska kunna kopplas till en konkret formulering i det granskade innehållet.

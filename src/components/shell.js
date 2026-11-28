@@ -49,7 +49,7 @@ export function renderFooter() {
   return `
     <footer class="site-footer" role="contentinfo">
       <span>© 2026 Politiska Alternativ</span>
-      <span>Politiskt neutralt verktyg för demokratiskt tänkande</span>
+      <span>Politiskt obunden kunskapsplattform</span>
     </footer>
   `;
 }

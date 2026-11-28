@@ -97,7 +97,20 @@
   pointer-events: none;
   transition: opacity 0.15s;
 }
-.spectrum-dot:hover .spectrum-tip { opacity: 1; }
+.spectrum-dot:hover .spectrum-tip,
+.spectrum-dot:focus-visible .spectrum-tip { opacity: 1; }
+
+@media (max-width: 600px) {
+  .spectrum-dot[data-tooltip-align="start"] .spectrum-tip {
+    left: 0;
+    transform: none;
+  }
+  .spectrum-dot[data-tooltip-align="end"] .spectrum-tip {
+    left: auto;
+    right: 0;
+    transform: none;
+  }
+}
 .spectrum-sizekey {
   display: flex;
   gap: 1.6rem;

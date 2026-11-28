@@ -30,7 +30,9 @@ Analysera ideologin utifrån **första, andra och tredje ordningens effekter**:
 
 - **1:a ordningens effekter** – de direkta konsekvenserna av ideologins tillämpning, avsedda eller oavsedda.
 - **2:a ordningens effekter** – de indirekta konsekvenser som kan uppstå som följd av de direkta effekterna.
-- **3:e ordningens effekter** – de långsiktiga systemiska och strukturella konsekvenser som kan följa.
+- **3:e ordningens effekter** – konsekvenser som kan följa av andra ordningens effekter, till exempel förändringar i hur ett system fungerar.
+
+Ange tidshorisont separat när den är relevant. Ordningen anger effektens plats i orsakskedjan.
 
 Beskriv kort möjliga fördelar och nackdelar i varje led. Ange vilka mål eller värderingar bedömningen utgår från och vilka grupper som berörs. Visa hur effekterna hänger ihop och vilka förutsättningar de beror på. Kräv inte lika många fördelar och nackdelar. Ange när underlaget inte räcker för en effektkedja.
 

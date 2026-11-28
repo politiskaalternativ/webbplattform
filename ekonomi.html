@@ -24,7 +24,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Mono:wght@300;400;500&display=swap">
   <link rel="stylesheet" href="src/styles/global.css">
   <link rel="stylesheet" href="src/styles/detail-dialog.css">
-  <link rel="stylesheet" href="src/styles/ekonomi.css">
+  <link rel="stylesheet" href="src/styles/ekonomi.css?v=4d52a4b4fb9d">
 </head>
 <body>
 
@@ -38,9 +38,8 @@
       <p class="label anim-fade-up">Ekonomiska filosofier</p>
       <h1 class="anim-fade-up" style="animation-delay:0.12s">Hur ska ekonomin organiseras?</h1>
       <p class="page-lead anim-fade-up" style="animation-delay:0.24s">
-        Ekonomiska filosofier är de grundläggande synsätten på hur ett samhälle bör fördela resurser,
-        organisera produktion och balansera frihet mot trygghet. De är ryggraden i all politisk
-        ekonomi – förstår du dem förstår du varför politiska partier tänker som de gör.
+        Jämför hur olika ekonomiska system och skolor organiserar ägande, produktion och fördelning.
+        Undersök vilka avvägningar de gör och hur deras syn på statens och marknadens roll skiljer sig.
       </p>
       <div class="filter-bar anim-fade-up" style="animation-delay:0.36s">
         <span class="filter-label">Visa:</span>
@@ -129,7 +128,7 @@
       Nästa steg
     </p>
     <h2>Se ideologierna på kartan</h2>
-    <p>Placera de politiska ideologierna på etablerade kompasser och jämför deras positioner.</p>
+    <p>Jämför hur politiska ideologier placeras i modeller som belyser olika konfliktlinjer.</p>
     <a href="ideologikarta.html" class="btn btn-light">Vidare till ideologiska kartor</a>
   </section>
 
@@ -165,7 +164,10 @@
     const dot = document.createElement('div');
     dot.className = 'spectrum-dot';
     dot.dataset.tier = p.tier;
-    dot.style.left = p.axes.marknad + '%';
+    const position = p.axes.marknad;
+    dot.style.left = position + '%';
+    if (position < 25) dot.dataset.tooltipAlign = 'start';
+    if (position > 75) dot.dataset.tooltipAlign = 'end';
     dot.style.background = p.color;
     dot.innerHTML = `<span class="spectrum-tip">${p.label}</span>`;
     dot.tabIndex = 0;

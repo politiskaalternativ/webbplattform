@@ -1,7 +1,7 @@
 {
   "name": "politiska-alternativ",
   "version": "1.0.0",
-  "description": "Politiskt neutralt verktyg för att formulera en personlig ideologisk AI-instruktion",
+  "description": "Politiskt obunden kunskapsplattform för självständigt politiskt tänkande och konstruktiva samtal",
   "main": "index.html",
   "scripts": {
     "start": "npx serve .",

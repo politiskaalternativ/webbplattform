@@ -47,7 +47,7 @@ Sajten är statisk, utan inloggning, konton eller inbyggd AI. Användaren kan ta
 
 ## Metodologiska principer
 
-Den nya inriktningen bygger på sex kompletterande principer:
+Plattformen bygger på sex metodprinciper.
 
 | Princip | Innebörd |
 |---|---|
@@ -72,9 +72,8 @@ Instruktionen ber AI:n leverera analysen i sex fasta delar:
 1. **Sammanfattning** — en kort, neutral beskrivning av ideologins kärnvärden.
 2. **Politisk position** — placering på tre axlar (Ekonomi: stat↔marknad, Frihet:
    libertariansk↔auktoritär, Kultur: progressiv↔konservativ) på en skala −10 till +10.
-3. **Styrkor och svagheter** — analyserade som **effektkedjor i tre led**: första ordningens
-   (direkta, avsedda eller oavsedda), andra ordningens (indirekta följdeffekter) och tredje ordningens
-   (långsiktiga, strukturella) konsekvenser.
+3. **Styrkor och svagheter** — direkta konsekvenser, deras följdeffekter och
+   konsekvenser som kan uppstå i nästa led. Tidshorisonten bedöms separat.
 4. **Kritik från fyra håll** — invändningar från vänster, höger, frihetligt och auktoritärt
    perspektiv, presenterade sakligt på sina egna villkor.
 5. **Historiska och aktuella exempel** — upp till fyra exempel att fördjupa sig i,
@@ -107,12 +106,12 @@ startprompt finns längst ned på [AI-analys-sidan](https://politiskaalternativ.
 
 | Sida | Beskrivning |
 |------|-------------|
-| [Start](https://politiskaalternativ.se/) | Introduktion till flerdimensionellt politiskt tänkande, konstruktiva samtal, förändringsmekanismer och sex metodologiska principer. |
+| [Start](https://politiskaalternativ.se/) | Introduktion till flerdimensionellt politiskt tänkande, konstruktiva samtal, förändringsmekanismer och sex metodologiska principer. Jämförelsen visar en skala per dimension och avsnittet Fördjupning leder till ideologibiblioteket. |
 | [AI-analys](https://politiskaalternativ.se/verktyg.html) | Steg-för-steg-process för att kopiera in och använda den personliga ideologiska AI-instruktionen (se ovan), samt en kopierbar startprompt för Agent Skill-varianten som riktar sig mot AI-kodningsagenter. |
 | [Bibliotek](https://politiskaalternativ.se/bibliotek.html) | Referensbibliotek med 12 klassiska ideologier i jämförbar struktur (kärnprinciper, tänkare, inre spänningar), filtrerbart på teman som frihet, jämlikhet, ordning och hållbarhet. |
 | [Strategier](https://politiskaalternativ.se/strategier.html) | 9 politiska strategier (populism, polarisering, klasspolitik, nationalism, identitetspolitik, teknokrati, triangulering, ledarpersonalisering, klientelism) i jämförbar struktur — mål, mobilisering, makttaktik och effektkedjor — med ett vägvalsdiagram som visar hur samma strategi kan leda till demokratisk förnyelse eller demokratisk tillbakagång beroende på hur den praktiseras. |
 | [Ekonomi](https://politiskaalternativ.se/ekonomi.html) | Visualisering och jämförelse av grundläggande ekonomiska filosofier, från planekonomi till fri marknad. |
-| [Kartor](https://politiskaalternativ.se/ideologikarta.html) | Fyra etablerade modeller för politiska likheter och skillnader (analytiska förenklingar, inte identiteter): Politisk kompass, Nolan-diagrammet, GAL–TAN och den kulturella kartan (Inglehart–Welzel). |
+| [Kartor](https://politiskaalternativ.se/ideologikarta.html) | Fyra modeller för politiska likheter och skillnader. Klick på en ideologis tolkningsområde, mittpunkt eller namn öppnar samma fördjupning som i biblioteket. |
 
 ## Varför politisk neutralitet
 
@@ -128,12 +127,12 @@ Framgång handlar om fördjupad förståelse och bättre förutsättningar för 
 
 | Fil | Innehåll |
 |-----|----------|
-| `src/lib/ideologies.js` | Datakälla för biblioteket — 12 ideologier med kärnprinciper, tänkare och spänningar. |
+| `src/lib/ideologies.js` | Gemensam datakälla för biblioteket och kartorna med 12 ideologier, kärnprinciper, tänkare och spänningar. |
 | `src/lib/ideology-tags.js` | Delad taggning av ideologier (tema-kategorier och tagMap) som används av både bibliotek.html och ideologikarta.html. |
 | `src/lib/strategies.js` | Datakälla för strategisidan — 9 strategier med mål, mobilisering, makttaktik, effektkedjor i tre led och vägval mellan demokratisk och auktoritär tillämpning. |
 | `src/lib/economics.js` | Datakälla för ekonomisidan — 9 ekonomiska filosofier med grundpelare, statssyn, fördelning, positionering och intern kritik. |
 | `src/lib/principles.json` | Det treaxliga ramverket (Ekonomi, Frihet, Kultur) på en skala från −10 till +10. |
-| `src/lib/problems.json` | Bevarad datakälla för tidigare problemkort; används inte på den nya startsidan. |
+| `src/lib/problems.json` | Historisk datakälla för problemkorten på den tidigare startsidan. |
 | `docs/ai/verktyg-personlig-ideologisk-ai-instruktion.md` | Grundinstruktionen som används i AI-analysverktyget. |
 | `skills/politisk-analys/` | Portabel Agent Skill för att granska artiklar, förslag, tal och sociala medier-inlägg (länk eller inklistrad text); hämtar ideologies.js/strategies.js/principles.json live istället för att duplicera dem. |
 
@@ -154,8 +153,6 @@ Vill du köra sajten lokalt eller bidra med kod? Se [`docs/STRUCTURE.md`](docs/S
 för arkitekturbeslut och en guide till att lägga till ideologier, strategier eller sidor.
 
 ## Fortsatt utveckling
-
-Startsidan har omarbetats enligt den nya inriktningen. Befintliga undersidor och AI-verktyg bevaras i första etappen.
 
 - Förtydliga på sikt kartornas begränsningar och komplettera AI-analysen med perspektivprövning, antagandeprövning och framsyn.
 - Skapa och exportera personliga AI-instruktioner
