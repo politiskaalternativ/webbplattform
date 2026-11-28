@@ -69,6 +69,8 @@ länkar annars bryts.
 - **Cormorant Garamond** — Display/brödtext. Serifftypsnitt med stark editorial karaktär.
 - **DM Mono** — Labels, taggar, knappar. Skapar kontrast mot serifferna.
 
+Gemensamma typografiska variabler i `src/styles/global.css`: `--text-hero`, `--text-section`, `--text-lead`, `--text-body`, `--text-card-title`, `--text-card-body`, `--text-label`, `--text-reflection` och `--text-cta-body`. Använd dessa för motsvarande redaktionella element på nya sidor. Ingresser har normalt maxbredd 62ch. Startsidan får behålla sin särskilda hero; diagram, kodblock och täta funktionella komponenter kan ha egna skalor. Kontrollera mobil och desktop vid ändringar.
+
 ### Färgpalett
 | Token | Värde | Användning |
 |-------|-------|------------|

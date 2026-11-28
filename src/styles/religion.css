@@ -1,28 +1,30 @@
 .page-hero{padding:5rem var(--gutter) 4rem;border-bottom:1px solid var(--rule)}
 .page-hero-inner,.religion-inner{max-width:var(--max-w);margin:0 auto}
-.page-hero h1{font-size:clamp(3rem,5vw,5rem);margin:1rem 0 1.5rem}
-.page-lead{font-size:1.1rem;color:var(--muted);font-weight:300;max-width:62ch;line-height:1.85;margin-bottom:1rem}
+.page-hero h1{font-size: var(--text-hero);margin:1rem 0 1.5rem}
+.page-lead{font-size: var(--text-lead);color:var(--muted);font-weight:300;max-width:62ch;line-height:1.85;margin-bottom:1rem}
 .religion-section{padding:4rem var(--gutter);border-bottom:1px solid var(--rule)}
 .religion-section:nth-of-type(odd){background:var(--white)}
-.section-title{font-size:clamp(2rem,3.5vw,3rem);margin:1rem 0 1.2rem}
+.section-title{font-size: var(--text-section);margin:1rem 0 1.2rem}
 .religion-inner>p:not(.label){max-width:75ch;color:var(--muted);margin-bottom:1.5rem}
 .religion-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;margin:1.7rem 0}
 .religion-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
 .religion-card{border:1px solid var(--rule);background:var(--paper);padding:1.8rem;min-width:0}
 .religion-card{border-top:4px solid var(--accent)}
-.religion-card .label{font-size:.58rem;letter-spacing:.14em;margin-bottom:.8rem}
+.religion-card .label{font-size: var(--text-label);letter-spacing:.14em;margin-bottom:.8rem}
 .religion-card .label::before{display:none}
-.religion-card h3{font-size:1.5rem;font-style:italic;font-weight:400;margin-bottom:.7rem}
+.religion-card h3{font-size: var(--text-card-title);font-style:italic;font-weight:400;margin-bottom:.7rem}
 .religion-card p{color:var(--muted);font-weight:300;line-height:1.7}
 .note{border-left:2px solid var(--accent);padding:.7rem 1.1rem;margin-top:1.5rem}
 .compare-banner{background:var(--accent);padding:7rem var(--gutter)}
 .compare-inner{max-width:600px}
 .compare-banner .label{color:rgba(245,240,232,.7)}
-.compare-banner h2{font-size:clamp(2rem,3.5vw,3rem);color:var(--paper);margin:1rem 0}
-.compare-banner p:not(.label){font-size:1.05rem;font-weight:300;color:rgba(245,240,232,.85);margin-bottom:2.5rem;line-height:1.7}
+.compare-banner h2{font-size: var(--text-section);color:var(--paper);margin:1rem 0}
+.compare-banner p:not(.label){font-size: var(--text-cta-body);font-weight:300;color:rgba(245,240,232,.85);margin-bottom:2.5rem;line-height:1.7}
 @media(max-width:900px){.page-hero{padding:3rem 1.5rem 2.5rem}.religion-section{padding:3rem 1.5rem}.religion-grid,.religion-grid.two{grid-template-columns:1fr}.religion-card{padding:1.3rem}.compare-banner{padding:4rem 1.5rem}}
 
 .hero-question{max-width:65ch;margin-top:1.6rem;padding-top:1.4rem;border-top:1px solid var(--rule);font-size:clamp(1.45rem,2.5vw,2rem);font-style:italic;line-height:1.35;color:var(--ink)}
 .reflection-questions{max-width:75ch;border-left:2px solid var(--accent);padding:.25rem 1.2rem;margin-top:1.5rem}
-.reflection-questions p{font-size:1.15rem;color:var(--ink);line-height:1.55}
+.reflection-questions p{font-size: var(--text-reflection);color:var(--ink);line-height:1.55}
 .reflection-questions p+p{margin-top:1rem}
+
+.page-lead { max-width: 62ch; }

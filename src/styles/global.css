@@ -12,6 +12,17 @@
 
 /* ── Tokens ── */
 :root {
+  /* Shared editorial typography */
+  --text-hero: clamp(3rem, 5vw, 5rem);
+  --text-section: clamp(2rem, 3.5vw, 3rem);
+  --text-lead: 1.1rem;
+  --text-body: 1rem;
+  --text-card-title: 1.5rem;
+  --text-card-body: 1rem;
+  --text-label: .65rem;
+  --text-reflection: 1.15rem;
+  --text-cta-body: 1.05rem;
+
   --ink:        #1a1814;
   --paper:      #f5f0e8;
   --paper-dark: #ede8d8;
@@ -124,7 +135,7 @@ h1, h2, h3, h4 {
 /* ── Shared label ── */
 .label {
   font-family: var(--font-mono);
-  font-size: 0.65rem;
+  font-size: var(--text-label);
   letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--accent);

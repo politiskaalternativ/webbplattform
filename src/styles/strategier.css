@@ -11,12 +11,12 @@
 .page-hero-inner { max-width: var(--max-w); margin: 0 auto; }
 
 .page-hero h1 {
-  font-size: clamp(3rem, 5vw, 5rem);
+  font-size: var(--text-hero);
   margin: 1rem 0 1.5rem;
 }
 
 .page-lead {
-  font-size: 1.1rem;
+  font-size: var(--text-lead);
   color: var(--muted);
   font-weight: 300;
   max-width: 62ch;
@@ -136,7 +136,7 @@
 }
 
 .card-title {
-  font-size: 1.5rem;
+  font-size: var(--text-card-title);
   font-style: italic;
   font-weight: 400;
   line-height: 1.2;
@@ -145,7 +145,7 @@
 }
 
 .card-tagline {
-  font-size: 0.9rem;
+  font-size: var(--text-card-body);
   font-weight: 300;
   color: var(--muted);
   line-height: 1.6;
@@ -458,13 +458,13 @@
 .compare-inner { max-width: 600px; }
 
 .compare-banner h2 {
-  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-size: var(--text-section);
   color: var(--paper);
   margin: 1rem 0 1rem;
 }
 
 .compare-banner p {
-  font-size: 1.05rem;
+  font-size: var(--text-cta-body);
   font-weight: 300;
   color: rgba(245,240,232,0.75);
   margin-bottom: 2.5rem;
@@ -484,3 +484,5 @@
 @media (max-width: 600px) {
   .strategy-grid { grid-template-columns: 1fr; }
 }
+
+.page-lead { max-width: 62ch; }
