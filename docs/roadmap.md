@@ -4,7 +4,8 @@
 
 Grundplattformen är byggd och publicerad på https://politiskaalternativ.se/:
 
-- Sex sidor: start, AI-analys, bibliotek, strategier, ekonomi, ideologikarta.
+- Sju sidor: start, bibliotek, strategier, religion, ekonomi, ideologikarta, AI-analys.
+- Religionssida om personlig övertygelse, politiskt inflytande, offentlig makt och demokratiska processer, med effektkedjor och öppna reflektionsfrågor.
 - Ideologibibliotek med 12 ideologier i jämförbar struktur (`src/lib/ideologies.js`).
 - Strategisida med 9 politiska strategier (populism, polarisering, klasspolitik,
   nationalism, identitetspolitik, teknokrati, triangulering, ledarpersonalisering,
