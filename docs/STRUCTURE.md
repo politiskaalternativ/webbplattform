@@ -100,7 +100,7 @@ makttaktik, effektkedjor i tre led, vägvalsdiagram (demokratisk/auktoritär ban
 → Nästa steg-CTA (till religion.html)
 
 ### religion.html
-Page hero → Tre dimensioner → Institutionella modeller → Interaktiva dilemman utan förvalda svar → Effektkedjor → Nästa steg-CTA (till ekonomi.html). Redaktionella metodanteckningar finns i HTML-källan.
+Page hero med öppen huvudfråga → Tre dimensioner → Politiska påverkansformer → Institutionella vägval → Demokratiska processer med sex öppna analysfrågor → Effektkedjor → Avslutande reflektion → Nästa steg-CTA (till ekonomi.html). Redaktionella metodanteckningar finns i HTML-källan.
 
 ### ekonomi.html
 Page hero + filter → Spektrumbar → Filosofigrid → Detaljpanel (slide-in, dp-*-konvention):
