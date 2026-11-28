@@ -11,7 +11,7 @@ export function renderNav(activePage = '') {
     { href: 'religion.html',     label: 'Religion' },
     { href: 'ekonomi.html',      label: 'Ekonomi' },
     { href: 'ideologikarta.html', label: 'Kartor' },
-    { href: 'ai.html',           label: 'AI och makt' },
+    { href: 'ai.html',           label: 'AI och samhället' },
     { href: 'verktyg.html',      label: 'AI-analys' },
   ];
 
