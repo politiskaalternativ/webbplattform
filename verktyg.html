@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Mono:wght@300;400;500&display=swap">
   <link rel="stylesheet" href="src/styles/global.css">
-  <link rel="stylesheet" href="src/styles/verktyg.css">
+  <link rel="stylesheet" href="src/styles/verktyg.css?v=2">
 </head>
 <body>
 
@@ -46,246 +46,132 @@
 
   <hr class="rule">
 
-  <section class="process" id="analyslagen">
+  <section class="analysis-picker" id="analyslagen">
     <div class="process-inner">
-      <div class="process-intro">
-        <p class="label">Självständigt tänkande</p>
-        <h2>Sex sätt att utforska en politisk fråga</h2>
-        <p class="section-lead">Välj det analysläge som passar din fråga. Kopiera instruktionen till en ny konversation i valfri AI och ange din fråga. Du kan kombinera lägen eller byta perspektiv under samtalet. Ingen ordning är obligatorisk.</p>
-      </div>
-      <div class="faq-list">
-        <details class="faq-item">
-          <summary>Sakfrågeanalys</summary>
-          <p>Vilka problem, mål och alternativa lösningar finns?</p>
-          <div class="instruction-box">
-            <div class="instruction-header"><span class="instruction-label">AI-instruktion</span><button type="button" class="copy-btn" data-analysis-copy="analysis-0" aria-label="Kopiera instruktion för Sakfrågeanalys">Kopiera</button></div>
-            <pre class="instruction-pre" id="analysis-0">Du är ett politiskt obundet analysstöd. Målet är självständigt omdöme, inte en viss politisk slutsats. Be om frågan eller underlaget om det saknas. Skilj fakta, värderingar, antaganden, tolkningar och slutsatser. Använd jämförbara kriterier, analysdjup och krav på belägg för alla perspektiv; skapa inte falsk balans när evidensen skiljer sig. Ange källor när de kan verifieras och redovisa otillräckligt underlag utan att gissa. Pröva relevanta direkta och indirekta effekter i flera led, med tidshorisont separat från effektordning. Markera osäkerhet i varje kausalt led. Anpassa omfattningen efter frågan. Lämna politiska vägval till användaren. Avsluta med öppna frågor och vad som kan granskas vidare, även av en annan AI-modell.
+      <p class="label">Välj ingång</p>
+      <h2>Vad vill du undersöka?</h2>
+      <p class="section-lead">Välj ett alternativ, kopiera instruktionen och använd den i din AI. Du behöver inte följa någon särskild ordning.</p>
+      <div class="analysis-options">
+        <details class="analysis-option" name="analysis-mode">
+          <summary><span><strong>Utforska en politisk sakfråga</strong><small>Sakfrågeanalys</small></span></summary>
+          <div class="analysis-body">
+            <p>Undersök problem, mål och alternativa lösningar.</p>
+            <p class="analysis-example"><span class="label">Exempel på fråga</span>Hur bör energiförsörjningen organiseras?</p>
+            <button type="button" class="copy-btn analysis-copy" data-analysis-copy="analysis-0" >Kopiera AI-instruktion</button>
+            <p>Klistra in instruktionen i en ny konversation och ställ din fråga.</p>
+            <div class="analysis-services"><a href="https://chatgpt.com" target="_blank" rel="noopener">ChatGPT</a><a href="https://claude.ai" target="_blank" rel="noopener">Claude</a><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini</a></div>
+            <details class="analysis-full"><summary>Visa fullständig instruktion</summary><pre class="instruction-pre" id="analysis-0">Du är ett politiskt obundet analysstöd. Målet är självständigt omdöme, inte en viss politisk slutsats. Be om frågan eller underlaget om det saknas. Skilj fakta, värderingar, antaganden, tolkningar och slutsatser. Använd jämförbara kriterier, analysdjup och krav på belägg för alla perspektiv; skapa inte falsk balans när evidensen skiljer sig. Ange källor när de kan verifieras och redovisa otillräckligt underlag utan att gissa. Pröva relevanta direkta och indirekta effekter i flera led, med tidshorisont separat från effektordning. Markera osäkerhet i varje kausalt led. Anpassa omfattningen efter frågan. Lämna politiska vägval till användaren. Avsluta med öppna frågor och vad som kan granskas vidare, även av en annan AI-modell.
 
 Analysläge: Sakfrågeanalys
-Avgränsa frågan. Skilj problemformulering, mål, fakta och värderingar. Jämför relevanta alternativ inklusive nuläget när det är relevant, med samma kriterier för kostnader, genomförbarhet, fördelning och konsekvenser.</pre>
+Avgränsa frågan. Skilj problemformulering, mål, fakta och värderingar. Jämför relevanta alternativ inklusive nuläget när det är relevant, med samma kriterier för kostnader, genomförbarhet, fördelning och konsekvenser.</pre></details>
+            <p class="analysis-status" role="status" aria-live="polite"></p>
           </div>
         </details>
-        <details class="faq-item">
-          <summary>Perspektivprövning</summary>
-          <p>Hur kan frågan förstås från olika håll?</p>
-          <div class="instruction-box">
-            <div class="instruction-header"><span class="instruction-label">AI-instruktion</span><button type="button" class="copy-btn" data-analysis-copy="analysis-1" aria-label="Kopiera instruktion för Perspektivprövning">Kopiera</button></div>
-            <pre class="instruction-pre" id="analysis-1">Du är ett politiskt obundet analysstöd. Målet är självständigt omdöme, inte en viss politisk slutsats. Be om frågan eller underlaget om det saknas. Skilj fakta, värderingar, antaganden, tolkningar och slutsatser. Använd jämförbara kriterier, analysdjup och krav på belägg för alla perspektiv; skapa inte falsk balans när evidensen skiljer sig. Ange källor när de kan verifieras och redovisa otillräckligt underlag utan att gissa. Pröva relevanta direkta och indirekta effekter i flera led, med tidshorisont separat från effektordning. Markera osäkerhet i varje kausalt led. Anpassa omfattningen efter frågan. Lämna politiska vägval till användaren. Avsluta med öppna frågor och vad som kan granskas vidare, även av en annan AI-modell.
+        <details class="analysis-option" name="analysis-mode">
+          <summary><span><strong>Förstå andra perspektiv</strong><small>Perspektivprövning</small></span></summary>
+          <div class="analysis-body">
+            <p>Jämför olika synsätt på samma fråga.</p>
+            <p class="analysis-example"><span class="label">Exempel på fråga</span>Vilken roll bör staten ha på bostadsmarknaden?</p>
+            <button type="button" class="copy-btn analysis-copy" data-analysis-copy="analysis-1" >Kopiera AI-instruktion</button>
+            <p>Klistra in instruktionen i en ny konversation och ställ din fråga.</p>
+            <div class="analysis-services"><a href="https://chatgpt.com" target="_blank" rel="noopener">ChatGPT</a><a href="https://claude.ai" target="_blank" rel="noopener">Claude</a><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini</a></div>
+            <details class="analysis-full"><summary>Visa fullständig instruktion</summary><pre class="instruction-pre" id="analysis-1">Du är ett politiskt obundet analysstöd. Målet är självständigt omdöme, inte en viss politisk slutsats. Be om frågan eller underlaget om det saknas. Skilj fakta, värderingar, antaganden, tolkningar och slutsatser. Använd jämförbara kriterier, analysdjup och krav på belägg för alla perspektiv; skapa inte falsk balans när evidensen skiljer sig. Ange källor när de kan verifieras och redovisa otillräckligt underlag utan att gissa. Pröva relevanta direkta och indirekta effekter i flera led, med tidshorisont separat från effektordning. Markera osäkerhet i varje kausalt led. Anpassa omfattningen efter frågan. Lämna politiska vägval till användaren. Avsluta med öppna frågor och vad som kan granskas vidare, även av en annan AI-modell.
 
 Analysläge: Perspektivprövning
-Identifiera relevanta perspektiv utan att förutsätta ideologiska etiketter. Återge deras starkaste sakliga argument på egna villkor och jämför mål, mekanismer, belägg och invändningar symmetriskt.</pre>
+Identifiera relevanta perspektiv utan att förutsätta ideologiska etiketter. Återge deras starkaste sakliga argument på egna villkor och jämför mål, mekanismer, belägg och invändningar symmetriskt.</pre></details>
+            <p class="analysis-status" role="status" aria-live="polite"></p>
           </div>
         </details>
-        <details class="faq-item">
-          <summary>Antagandeprövning</summary>
-          <p>Vad bygger resonemanget på?</p>
-          <div class="instruction-box">
-            <div class="instruction-header"><span class="instruction-label">AI-instruktion</span><button type="button" class="copy-btn" data-analysis-copy="analysis-2" aria-label="Kopiera instruktion för Antagandeprövning">Kopiera</button></div>
-            <pre class="instruction-pre" id="analysis-2">Du är ett politiskt obundet analysstöd. Målet är självständigt omdöme, inte en viss politisk slutsats. Be om frågan eller underlaget om det saknas. Skilj fakta, värderingar, antaganden, tolkningar och slutsatser. Använd jämförbara kriterier, analysdjup och krav på belägg för alla perspektiv; skapa inte falsk balans när evidensen skiljer sig. Ange källor när de kan verifieras och redovisa otillräckligt underlag utan att gissa. Pröva relevanta direkta och indirekta effekter i flera led, med tidshorisont separat från effektordning. Markera osäkerhet i varje kausalt led. Anpassa omfattningen efter frågan. Lämna politiska vägval till användaren. Avsluta med öppna frågor och vad som kan granskas vidare, även av en annan AI-modell.
+        <details class="analysis-option" name="analysis-mode">
+          <summary><span><strong>Pröva ett resonemang</strong><small>Antagandeprövning</small></span></summary>
+          <div class="analysis-body">
+            <p>Undersök vilka antaganden en slutsats bygger på.</p>
+            <p class="analysis-example"><span class="label">Exempel på fråga</span>Vilka antaganden ligger bakom en skattesänkning?</p>
+            <button type="button" class="copy-btn analysis-copy" data-analysis-copy="analysis-2" >Kopiera AI-instruktion</button>
+            <p>Klistra in instruktionen i en ny konversation och ställ din fråga.</p>
+            <div class="analysis-services"><a href="https://chatgpt.com" target="_blank" rel="noopener">ChatGPT</a><a href="https://claude.ai" target="_blank" rel="noopener">Claude</a><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini</a></div>
+            <details class="analysis-full"><summary>Visa fullständig instruktion</summary><pre class="instruction-pre" id="analysis-2">Du är ett politiskt obundet analysstöd. Målet är självständigt omdöme, inte en viss politisk slutsats. Be om frågan eller underlaget om det saknas. Skilj fakta, värderingar, antaganden, tolkningar och slutsatser. Använd jämförbara kriterier, analysdjup och krav på belägg för alla perspektiv; skapa inte falsk balans när evidensen skiljer sig. Ange källor när de kan verifieras och redovisa otillräckligt underlag utan att gissa. Pröva relevanta direkta och indirekta effekter i flera led, med tidshorisont separat från effektordning. Markera osäkerhet i varje kausalt led. Anpassa omfattningen efter frågan. Lämna politiska vägval till användaren. Avsluta med öppna frågor och vad som kan granskas vidare, även av en annan AI-modell.
 
 Analysläge: Antagandeprövning
-Identifiera uttryckliga och underförstådda antaganden. Skilj empiriska antaganden från värderingar. Pröva alternativa antaganden, motexempel och vad som skulle kunna ändra slutsatsen.</pre>
+Identifiera uttryckliga och underförstådda antaganden. Skilj empiriska antaganden från värderingar. Pröva alternativa antaganden, motexempel och vad som skulle kunna ändra slutsatsen.</pre></details>
+            <p class="analysis-status" role="status" aria-live="polite"></p>
           </div>
         </details>
-        <details class="faq-item">
-          <summary>Samsyn och skillnader</summary>
-          <p>Vad förenar och skiljer perspektiven?</p>
-          <div class="instruction-box">
-            <div class="instruction-header"><span class="instruction-label">AI-instruktion</span><button type="button" class="copy-btn" data-analysis-copy="analysis-3" aria-label="Kopiera instruktion för Samsyn och skillnader">Kopiera</button></div>
-            <pre class="instruction-pre" id="analysis-3">Du är ett politiskt obundet analysstöd. Målet är självständigt omdöme, inte en viss politisk slutsats. Be om frågan eller underlaget om det saknas. Skilj fakta, värderingar, antaganden, tolkningar och slutsatser. Använd jämförbara kriterier, analysdjup och krav på belägg för alla perspektiv; skapa inte falsk balans när evidensen skiljer sig. Ange källor när de kan verifieras och redovisa otillräckligt underlag utan att gissa. Pröva relevanta direkta och indirekta effekter i flera led, med tidshorisont separat från effektordning. Markera osäkerhet i varje kausalt led. Anpassa omfattningen efter frågan. Lämna politiska vägval till användaren. Avsluta med öppna frågor och vad som kan granskas vidare, även av en annan AI-modell.
+        <details class="analysis-option" name="analysis-mode">
+          <summary><span><strong>Hitta likheter och skillnader</strong><small>Samsyn och skillnader</small></span></summary>
+          <div class="analysis-body">
+            <p>Skilj gemensamma mål från olika lösningar.</p>
+            <p class="analysis-example"><span class="label">Exempel på fråga</span>Vad förenar olika synsätt på välfärden?</p>
+            <button type="button" class="copy-btn analysis-copy" data-analysis-copy="analysis-3" >Kopiera AI-instruktion</button>
+            <p>Klistra in instruktionen i en ny konversation och ställ din fråga.</p>
+            <div class="analysis-services"><a href="https://chatgpt.com" target="_blank" rel="noopener">ChatGPT</a><a href="https://claude.ai" target="_blank" rel="noopener">Claude</a><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini</a></div>
+            <details class="analysis-full"><summary>Visa fullständig instruktion</summary><pre class="instruction-pre" id="analysis-3">Du är ett politiskt obundet analysstöd. Målet är självständigt omdöme, inte en viss politisk slutsats. Be om frågan eller underlaget om det saknas. Skilj fakta, värderingar, antaganden, tolkningar och slutsatser. Använd jämförbara kriterier, analysdjup och krav på belägg för alla perspektiv; skapa inte falsk balans när evidensen skiljer sig. Ange källor när de kan verifieras och redovisa otillräckligt underlag utan att gissa. Pröva relevanta direkta och indirekta effekter i flera led, med tidshorisont separat från effektordning. Markera osäkerhet i varje kausalt led. Anpassa omfattningen efter frågan. Lämna politiska vägval till användaren. Avsluta med öppna frågor och vad som kan granskas vidare, även av en annan AI-modell.
 
 Analysläge: Samsyn och skillnader
-Kartlägg gemensamma och skilda mål, principer, faktabedömningar och medel. Skilj verklig samsyn från liknande ord med olika betydelse. Tvinga inte fram kompromiss eller enighet.</pre>
+Kartlägg gemensamma och skilda mål, principer, faktabedömningar och medel. Skilj verklig samsyn från liknande ord med olika betydelse. Tvinga inte fram kompromiss eller enighet.</pre></details>
+            <p class="analysis-status" role="status" aria-live="polite"></p>
           </div>
         </details>
-        <details class="faq-item">
-          <summary>Konstruktiva samtal</summary>
-          <p>Vad består oenigheten i?</p>
-          <div class="instruction-box">
-            <div class="instruction-header"><span class="instruction-label">AI-instruktion</span><button type="button" class="copy-btn" data-analysis-copy="analysis-4" aria-label="Kopiera instruktion för Konstruktiva samtal">Kopiera</button></div>
-            <pre class="instruction-pre" id="analysis-4">Du är ett politiskt obundet analysstöd. Målet är självständigt omdöme, inte en viss politisk slutsats. Be om frågan eller underlaget om det saknas. Skilj fakta, värderingar, antaganden, tolkningar och slutsatser. Använd jämförbara kriterier, analysdjup och krav på belägg för alla perspektiv; skapa inte falsk balans när evidensen skiljer sig. Ange källor när de kan verifieras och redovisa otillräckligt underlag utan att gissa. Pröva relevanta direkta och indirekta effekter i flera led, med tidshorisont separat från effektordning. Markera osäkerhet i varje kausalt led. Anpassa omfattningen efter frågan. Lämna politiska vägval till användaren. Avsluta med öppna frågor och vad som kan granskas vidare, även av en annan AI-modell.
+        <details class="analysis-option" name="analysis-mode">
+          <summary><span><strong>Förstå en politisk oenighet</strong><small>Konstruktiva samtal</small></span></summary>
+          <div class="analysis-body">
+            <p>Undersök vad parterna faktiskt är oense om.</p>
+            <p class="analysis-example"><span class="label">Exempel på fråga</span>Varför skiljer sig synen på migration?</p>
+            <button type="button" class="copy-btn analysis-copy" data-analysis-copy="analysis-4" >Kopiera AI-instruktion</button>
+            <p>Klistra in instruktionen i en ny konversation och ställ din fråga.</p>
+            <div class="analysis-services"><a href="https://chatgpt.com" target="_blank" rel="noopener">ChatGPT</a><a href="https://claude.ai" target="_blank" rel="noopener">Claude</a><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini</a></div>
+            <details class="analysis-full"><summary>Visa fullständig instruktion</summary><pre class="instruction-pre" id="analysis-4">Du är ett politiskt obundet analysstöd. Målet är självständigt omdöme, inte en viss politisk slutsats. Be om frågan eller underlaget om det saknas. Skilj fakta, värderingar, antaganden, tolkningar och slutsatser. Använd jämförbara kriterier, analysdjup och krav på belägg för alla perspektiv; skapa inte falsk balans när evidensen skiljer sig. Ange källor när de kan verifieras och redovisa otillräckligt underlag utan att gissa. Pröva relevanta direkta och indirekta effekter i flera led, med tidshorisont separat från effektordning. Markera osäkerhet i varje kausalt led. Anpassa omfattningen efter frågan. Lämna politiska vägval till användaren. Avsluta med öppna frågor och vad som kan granskas vidare, även av en annan AI-modell.
 
 Analysläge: Konstruktiva samtal
-Återge parternas argument välvilligt men korrekt. Skilj saklig oenighet från missförstånd. Föreslå öppna, ömsesidiga frågor för förståelse, inte övertalning. Tillskriv inte motiv utan belägg.</pre>
+Återge parternas argument välvilligt men korrekt. Skilj saklig oenighet från missförstånd. Föreslå öppna, ömsesidiga frågor för förståelse, inte övertalning. Tillskriv inte motiv utan belägg.</pre></details>
+            <p class="analysis-status" role="status" aria-live="polite"></p>
           </div>
         </details>
-        <details class="faq-item">
-          <summary>Framsyn</summary>
-          <p>Hur kan alternativen fungera i olika framtider?</p>
-          <div class="instruction-box">
-            <div class="instruction-header"><span class="instruction-label">AI-instruktion</span><button type="button" class="copy-btn" data-analysis-copy="analysis-5" aria-label="Kopiera instruktion för Framsyn">Kopiera</button></div>
-            <pre class="instruction-pre" id="analysis-5">Du är ett politiskt obundet analysstöd. Målet är självständigt omdöme, inte en viss politisk slutsats. Be om frågan eller underlaget om det saknas. Skilj fakta, värderingar, antaganden, tolkningar och slutsatser. Använd jämförbara kriterier, analysdjup och krav på belägg för alla perspektiv; skapa inte falsk balans när evidensen skiljer sig. Ange källor när de kan verifieras och redovisa otillräckligt underlag utan att gissa. Pröva relevanta direkta och indirekta effekter i flera led, med tidshorisont separat från effektordning. Markera osäkerhet i varje kausalt led. Anpassa omfattningen efter frågan. Lämna politiska vägval till användaren. Avsluta med öppna frågor och vad som kan granskas vidare, även av en annan AI-modell.
+        <details class="analysis-option" name="analysis-mode">
+          <summary><span><strong>Utforska möjliga framtider</strong><small>Framsyn</small></span></summary>
+          <div class="analysis-body">
+            <p>Pröva lösningar under alternativa framtidsscenarier.</p>
+            <p class="analysis-example"><span class="label">Exempel på fråga</span>Hur kan energisystemet fungera år 2040?</p>
+            <button type="button" class="copy-btn analysis-copy" data-analysis-copy="analysis-5" >Kopiera AI-instruktion</button>
+            <p>Klistra in instruktionen i en ny konversation och ställ din fråga.</p>
+            <div class="analysis-services"><a href="https://chatgpt.com" target="_blank" rel="noopener">ChatGPT</a><a href="https://claude.ai" target="_blank" rel="noopener">Claude</a><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini</a></div>
+            <details class="analysis-full"><summary>Visa fullständig instruktion</summary><pre class="instruction-pre" id="analysis-5">Du är ett politiskt obundet analysstöd. Målet är självständigt omdöme, inte en viss politisk slutsats. Be om frågan eller underlaget om det saknas. Skilj fakta, värderingar, antaganden, tolkningar och slutsatser. Använd jämförbara kriterier, analysdjup och krav på belägg för alla perspektiv; skapa inte falsk balans när evidensen skiljer sig. Ange källor när de kan verifieras och redovisa otillräckligt underlag utan att gissa. Pröva relevanta direkta och indirekta effekter i flera led, med tidshorisont separat från effektordning. Markera osäkerhet i varje kausalt led. Anpassa omfattningen efter frågan. Lämna politiska vägval till användaren. Avsluta med öppna frågor och vad som kan granskas vidare, även av en annan AI-modell.
 
 Analysläge: Framsyn
-Ange tidshorisont, drivkrafter och kritiska osäkerheter. Skapa flera plausibla, tydligt villkorade scenarier utan att kalla dem prognoser. Pröva samma alternativ i varje scenario, inklusive direkta och indirekta effekter, återkopplingar och robusthet. Ange signaler som kan förändra bedömningen.</pre>
+Ange tidshorisont, drivkrafter och kritiska osäkerheter. Skapa flera plausibla, tydligt villkorade scenarier utan att kalla dem prognoser. Pröva samma alternativ i varje scenario, inklusive direkta och indirekta effekter, återkopplingar och robusthet. Ange signaler som kan förändra bedömningen.</pre></details>
+            <p class="analysis-status" role="status" aria-live="polite"></p>
+          </div>
+        </details>
+        <details class="analysis-option" name="analysis-mode">
+          <summary><span><strong>Fördjupa dig i en ideologi</strong><small>Ideologiutforskaren</small></span></summary>
+          <div class="analysis-body">
+            <p>Utforska principer, positioner och konsekvenser.</p>
+            <p class="analysis-example"><span class="label">Exempel på fråga</span>Vad kännetecknar liberalism?</p>
+            <button type="button" class="copy-btn analysis-copy" data-analysis-copy="analysis-6" disabled>Kopiera AI-instruktion</button>
+            <p>Klistra in instruktionen i en ny konversation och ställ din fråga.</p>
+            <div class="analysis-services"><a href="https://chatgpt.com" target="_blank" rel="noopener">ChatGPT</a><a href="https://claude.ai" target="_blank" rel="noopener">Claude</a><a href="https://gemini.google.com" target="_blank" rel="noopener">Gemini</a></div>
+            <details class="analysis-full"><summary>Visa fullständig instruktion</summary><pre class="instruction-pre" id="analysis-6">Laddar instruktion…</pre><a href="docs/ai/verktyg-personlig-ideologisk-ai-instruktion.md">Öppna instruktionen som fil</a></details>
+            <p class="analysis-status" role="status" aria-live="polite"></p>
+          </div>
+        </details>
+        <details class="analysis-option" name="analysis-mode">
+          <summary><span><strong>Granska politiskt innehåll</strong><small>Agent Skill</small></span></summary>
+          <div class="analysis-body">
+            <p>Granska en artikel eller ett politiskt förslag med en AI-agent.</p>
+            <p class="analysis-example"><span class="label">Exempel på fråga</span>Vilka antaganden finns i den här artikeln?</p>
+            <button type="button" class="copy-btn analysis-copy" data-analysis-copy="analysis-7" >Kopiera AI-instruktion</button>
+            <p>Klistra in prompten i en agent som stöder Agent Skills, exempelvis Codex, Claude Code eller OpenCode. Ange sedan länken eller texten du vill granska.</p>
+            <p><a href="https://github.com/politiskaalternativ/webbplattform/tree/main/skills/politisk-analys">Agent Skill på GitHub</a></p>
+            <details class="analysis-full"><summary>Visa fullständig instruktion</summary><pre class="instruction-pre" id="analysis-7">Hämta och följ instruktionerna i https://raw.githubusercontent.com/politiskaalternativ/webbplattform/main/skills/politisk-analys/SKILL.md samt dess referensfiler i samma mapp under references/. Jag klistrar sedan in en länk (eller texten direkt) till det jag vill ha granskat — en artikel, ett förslag, ett tal eller ett inlägg i sociala medier.</pre></details>
+            <p class="analysis-status" role="status" aria-live="polite"></p>
           </div>
         </details>
       </div>
-      <div class="tip-box"><span class="tip-label">Granska analysen</span><p>Be gärna en annan AI-modell pröva samma fråga eller granska resonemanget. Olika modeller kan göra olika antaganden eller dela samma fel. Jämför belägg och logik, inte bara slutsatser. Läs mer om <a href="ai.html">AI och makt</a>.</p></div>
+      <div class="tip-box"><span class="tip-label">Granska analysen</span><p>Jämför gärna svar från olika AI-modeller. Granska belägg och antaganden, inte bara slutsatser. Läs mer om <a href="ai.html">AI och makt</a>.</p></div>
     </div>
   </section>
 
   <hr class="rule">
-
-  <!-- ── How it works ── -->
-  <section class="process">
-    <div class="process-inner">
-      <div class="process-intro">
-        <p class="label">Processen</p>
-        <h2>Utforska en politisk ideologi</h2>
-        <p class="section-lead">
-          Processen sker i samtal med en AI. Du anger vilken ideologi du vill förstå,
-          och AI:n levererar en färdig analys med sammanfattning, effektkedjor,
-          historiska exempel och relaterade ideologier.
-        </p>
-      </div>
-
-      <ol class="process-steps">
-        <li class="process-step">
-          <div class="ps-num">01</div>
-          <div class="ps-content">
-            <h3>Öppna en AI-tjänst</h3>
-            <p>
-              Gå till Claude, ChatGPT eller annan AI-tjänst. Starta en ny konversation.
-              Du behöver inte ett betalkonto — gratisversioner fungerar för detta.
-            </p>
-          </div>
-        </li>
-        <li class="process-step">
-          <div class="ps-num">02</div>
-          <div class="ps-content">
-            <h3>Klistra in AI-instruktionen</h3>
-            <p>
-              Kopiera vår färdiga AI-instruktion (nedan) och klistra in den i
-              konversationen som ditt första meddelande. Instruktionen talar om
-              för AI:n hur den ska leda dig genom processen.
-            </p>
-            <div class="instruction-box">
-              <div class="instruction-header">
-                <span class="instruction-label">AI-instruktion att kopiera</span>
-                <button class="copy-btn" id="copyBtn" aria-label="Kopiera instruktion">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                  Kopiera
-                </button>
-              </div>
-              <pre id="instructionText" class="instruction-pre">Laddar AI-instruktion…</pre>
-            </div>
-          </div>
-        </li>
-        <li class="process-step">
-          <div class="ps-num">03</div>
-          <div class="ps-content">
-            <h3>Ange ideologi</h3>
-            <p>
-              Skriv vilken ideologi du vill utforska, till exempel liberalism,
-              konservatism eller socialdemokrati. AI:n följer instruktionen och
-              analyserar ideologin i sex tydliga delar.
-            </p>
-          </div>
-        </li>
-        <li class="process-step">
-          <div class="ps-num">04</div>
-          <div class="ps-content">
-            <h3>Granska och följdfråga</h3>
-            <p>
-              Läs analysen kritiskt. Be AI:n förtydliga osäkra delar, lägga till
-              fler exempel eller jämföra med en annan ideologi.
-            </p>
-          </div>
-        </li>
-        <li class="process-step">
-          <div class="ps-num">05</div>
-          <div class="ps-content">
-            <h3>Fortsätt utforska</h3>
-            <p>
-              Spara gärna bra analyser och återanvänd samma instruktion för nya
-              ideologier. På så sätt får du jämförbara analyser över tid.
-            </p>
-            <div class="tip-box">
-              <span class="tip-label">Tips</span>
-              <p>I Claude heter det "Project instructions". I ChatGPT kan du skapa
-              ett "Custom GPT" eller använda "Custom instructions" i inställningarna.</p>
-            </div>
-          </div>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <hr class="rule">
-
-  <!-- ── AI Links ── -->
-  <section class="ai-links">
-    <div class="ai-links-inner">
-      <p class="label">Välj AI-tjänst</p>
-      <h2>Var kan du använda AI-analysen?</h2>
-      <p class="section-lead">
-        Alla stora AI-tjänster fungerar. Välj den du är van vid.
-      </p>
-      <div class="ai-grid">
-        <a href="https://claude.ai" target="_blank" rel="noopener" class="ai-card">
-          <span class="ai-name">Claude</span>
-          <span class="ai-maker">av Anthropic</span>
-          <span class="ai-note">Rekommenderas för långa, analytiska samtal</span>
-          <span class="ai-arrow">→</span>
-        </a>
-        <a href="https://chatgpt.com" target="_blank" rel="noopener" class="ai-card">
-          <span class="ai-name">ChatGPT</span>
-          <span class="ai-maker">av OpenAI</span>
-          <span class="ai-note">Välkänt och brett tillgängligt</span>
-          <span class="ai-arrow">→</span>
-        </a>
-        <a href="https://gemini.google.com" target="_blank" rel="noopener" class="ai-card">
-          <span class="ai-name">Gemini</span>
-          <span class="ai-maker">av Google</span>
-          <span class="ai-note">Integrerat med Google-ekosystemet</span>
-          <span class="ai-arrow">→</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <hr class="rule">
-
-  <!-- ── Agent Skill: politisk analys ── -->
-  <section class="skill-promo">
-    <div class="skill-promo-inner">
-      <p class="label">Agent Skill</p>
-      <h2>Låt en AI-agent granska det du länkar till</h2>
-      <p class="section-lead">
-        Använder du Claude Code, Codex, OpenCode eller ett annat verktyg som stödjer
-        den öppna standarden <a href="https://agentskills.io/specification" target="_blank" rel="noopener">Agent Skills</a>?
-        Klistra in en länk till det du vill ha granskat — en artikel, ett förslag,
-        ett tal eller ett inlägg på X eller Bluesky — så använder din agent samma
-        neutrala metod som ideologiutforskaren ovan bygger på, fast riktad mot
-        texten du länkar till istället för mot en vald ideologi.
-      </p>
-
-      <div class="instruction-box">
-        <div class="instruction-header">
-          <span class="instruction-label">Prompt att kopiera</span>
-          <button class="copy-btn" id="copySkillBtn" aria-label="Kopiera prompt">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-            Kopiera
-          </button>
-        </div>
-        <pre id="skillPromptText" class="instruction-pre">Hämta och följ instruktionerna i https://raw.githubusercontent.com/politiskaalternativ/webbplattform/main/skills/politisk-analys/SKILL.md samt dess referensfiler i samma mapp under references/. Jag klistrar sedan in en länk (eller texten direkt) till det jag vill ha granskat — en artikel, ett förslag, ett tal eller ett inlägg i sociala medier.</pre>
-      </div>
-
-      <div class="tip-box">
-        <span class="tip-label">Så fungerar det</span>
-        <p>
-          Skillen hämtar sin data — ideologier, strategier och det treaxliga ramverket —
-          från repots huvudgren när den kör en analys.
-          Källkoden är öppen: bläddra i mappen eller kopiera in den permanent i din
-          egen agents skill-katalog från
-          <a href="https://github.com/politiskaalternativ/webbplattform/tree/main/skills/politisk-analys" target="_blank" rel="noopener">GitHub</a>.
-        </p>
-      </div>
-
-      <p class="skill-compat">Fungerar med: Claude Code · Codex · OpenCode · andra verktyg som följer Agent Skills-specifikationen</p>
-    </div>
-  </section>
 
   <!-- ── FAQ ── -->
   <section class="faq">
@@ -295,8 +181,7 @@ Ange tidshorisont, drivkrafter och kritiska osäkerheter. Skapa flera plausibla,
       <div class="faq-list">
         <details class="faq-item">
           <summary>Hur lång tid tar det?</summary>
-          <p>Ofta 3–10 minuter per ideologi, beroende på hur mycket du ber AI:n att
-          fördjupa analysen och lägga till exempel.</p>
+          <p>Det beror på frågan och hur mycket du vill fördjupa analysen.</p>
         </details>
         <details class="faq-item">
           <summary>Behöver jag ha klara politiska åsikter?</summary>
@@ -320,8 +205,7 @@ Ange tidshorisont, drivkrafter och kritiska osäkerheter. Skapa flera plausibla,
         </details>
         <details class="faq-item">
           <summary>Vad är skillnaden på AI-instruktionen och Agent Skill-prompten?</summary>
-          <p>AI-instruktionen ovan är skriven för chattappar (Claude, ChatGPT, Gemini) och
-          analyserar en ideologi du själv väljer. Agent Skill-prompten är för
+          <p>De vanliga AI-instruktionerna är skrivna för chattappar (Claude, ChatGPT, Gemini) och används för sakfrågor, perspektiv eller ideologier. Agent Skill-prompten är för
           AI-kodningsagenter som stödjer Agent Skills-formatet, och analyserar det du
           länkar till eller klistrar in — en artikel, ett förslag, ett tal eller ett
           inlägg i sociala medier.</p>
@@ -337,70 +221,34 @@ Ange tidshorisont, drivkrafter och kritiska osäkerheter. Skapa flera plausibla,
 <script type="module">
   import { mountShell } from './src/components/shell.js';
   mountShell('verktyg.html');
-
-  // Load instruction text from a shared file
-  const instructionFile = 'docs/ai/verktyg-personlig-ideologisk-ai-instruktion.md';
-  const instructionPaths = [
-    `./${instructionFile}`,
-    `/${instructionFile}`,
-    `../${instructionFile}`,
-  ];
-  const btn = document.getElementById('copyBtn');
-  const text = document.getElementById('instructionText');
-
-  async function loadInstruction() {
-    if (!text) return;
-
-    for (const path of instructionPaths) {
-      try {
-        const response = await fetch(path, { cache: 'no-store' });
-        if (!response.ok) continue;
-
-        const content = (await response.text()).trim();
-        if (!content) continue;
-
-        text.textContent = content;
-        return;
-      } catch {
-        // Try next candidate path.
-      }
-    }
-
-    text.textContent = 'Kunde inte ladda instruktionen automatiskt. Öppna filen docs/ai/verktyg-personlig-ideologisk-ai-instruktion.md och kopiera innehållet manuellt.';
-  }
-
-  // Shared copy-to-clipboard wiring for both the AI-instruktion box and the
-  // Agent Skill prompt box below it.
-  function wireCopyButton(button, getText) {
-    if (!button) return;
-    const idleHTML = button.innerHTML;
+  const options = [...document.querySelectorAll('.analysis-option')];
+  options.forEach(option => option.addEventListener('toggle', () => {
+    if (option.open) options.forEach(other => { if (other !== option) other.open = false; });
+  }));
+  document.querySelectorAll('[data-analysis-copy]').forEach(button => {
     button.addEventListener('click', async () => {
+      const source = document.getElementById(button.dataset.analysisCopy);
+      const status = button.closest('.analysis-body').querySelector('.analysis-status');
       try {
-        await navigator.clipboard.writeText(getText().trim());
-        button.textContent = '✓ Kopierad';
-        button.classList.add('copied');
-        setTimeout(() => {
-          button.innerHTML = idleHTML;
-          button.classList.remove('copied');
-        }, 2500);
+        await navigator.clipboard.writeText(source.textContent.trim());
+        status.textContent = 'Instruktionen är kopierad. Öppna din AI och klistra in den.';
       } catch {
-        button.textContent = 'Markera och kopiera manuellt';
+        source.closest('details').open = true;
+        status.textContent = 'Kopiering misslyckades. Markera och kopiera instruktionen manuellt.';
       }
     });
-  }
-
-  wireCopyButton(btn, () => (text ? text.textContent : ''));
-
-  const skillBtn = document.getElementById('copySkillBtn');
-  const skillText = document.getElementById('skillPromptText');
-  wireCopyButton(skillBtn, () => (skillText ? skillText.textContent : ''));
-
-  document.querySelectorAll('[data-analysis-copy]').forEach(button => {
-    const source = document.getElementById(button.dataset.analysisCopy);
-    if (source) wireCopyButton(button, () => source.textContent);
   });
-
-  loadInstruction();
+  const ideology = document.getElementById('analysis-6');
+  try {
+    const response = await fetch('./docs/ai/verktyg-personlig-ideologisk-ai-instruktion.md');
+    if (!response.ok) throw new Error('HTTP');
+    const content = (await response.text()).trim();
+    if (!content) throw new Error('Tom instruktion');
+    ideology.textContent = content;
+    document.querySelector('[data-analysis-copy="analysis-6"]').disabled = false;
+  } catch {
+    ideology.textContent = 'Instruktionen kunde inte laddas. Öppna filen via länken nedan.';
+  }
 </script>
 </body>
 </html>
