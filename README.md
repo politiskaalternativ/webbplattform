@@ -4,7 +4,7 @@ En politiskt obunden kunskapsplattform för självständigt politiskt tänkande 
 
 **Från politiska positioner till politiska samtal.**
 
-När vi förstår vår oenighet kan vi prata om det som förenar oss.
+När vi ser fler dimensioner i politiken får vi större förståelse för varandras perspektiv.
 
 **https://politiskaalternativ.se/**
 

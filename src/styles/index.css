@@ -43,7 +43,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  position: relative;
+  gap: clamp(.75rem, 2vw, 2rem);
   padding-left: 4rem;
   border-left: 1px solid var(--rule);
   min-height: 320px;
@@ -51,8 +51,7 @@
 
 .quote-card {
   max-width: 36ch;
-  position: relative;
-  z-index: 2;
+  min-width: 0;
 }
 
 .quote-ornament {
@@ -83,17 +82,14 @@
 }
 
 .hero-deco {
-  position: absolute;
-  bottom: -3rem;
-  right: -1rem;
-  font-size: 20rem;
+  flex: none;
+  font-size: clamp(6rem, 12vw, 10rem);
   font-weight: 300;
   color: transparent;
   -webkit-text-stroke: 1px var(--rule);
   line-height: 1;
   user-select: none;
   pointer-events: none;
-  z-index: 0;
 }
 
 /* ── Scroll hint ── */
