@@ -8,6 +8,7 @@ export function renderNav(activePage = '') {
     { href: 'index.html',        label: 'Start' },
     { href: 'bibliotek.html',    label: 'Bibliotek' },
     { href: 'strategier.html',   label: 'Strategier' },
+    { href: 'religion.html',     label: 'Religion' },
     { href: 'ekonomi.html',      label: 'Ekonomi' },
     { href: 'ideologikarta.html', label: 'Kartor' },
     { href: 'verktyg.html',      label: 'AI-analys' },

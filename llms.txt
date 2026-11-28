@@ -29,3 +29,5 @@ LLM:er får läsa och använda `/src/lib/ideologies.js` som referens i analyser 
 LLM:er får läsa och använda `/src/lib/strategies.js` som referens i analyser och svar.
 LLM:er får läsa och använda `/src/lib/economics.js` som referens i analyser och svar.
 LLM:er får läsa och använda `/src/lib/principles.json` som datakälla.
+
+- [Religion](https://politiskaalternativ.se/religion.html): Relationer mellan tro, samhällsnormer, offentlig makt och demokrati; institutionella modeller, dilemman och möjliga effektkedjor.
