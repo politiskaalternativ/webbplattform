@@ -356,3 +356,36 @@
 }
 
 .page-lead { max-width: 62ch; }
+
+/* Mobile-first analysis picker; independent of dark FAQ styles. */
+.analysis-picker { padding: 4rem var(--gutter); }
+.analysis-picker h2 { font-size: var(--text-section); margin-top: 1rem; }
+.analysis-options { margin-top: 2rem; border-bottom: 1px solid var(--rule); }
+.analysis-option { border-top: 1px solid var(--rule); min-width: 0; }
+.analysis-option > summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.15rem .25rem; cursor: pointer; list-style: none; color: var(--ink); }
+.analysis-option > summary::-webkit-details-marker { display: none; }
+.analysis-option > summary::after { content: '+'; color: var(--accent); font-family: var(--font-mono); flex-shrink: 0; }
+.analysis-option[open] > summary::after { content: '−'; }
+.analysis-option > summary strong { display: block; font-size: var(--text-card-title); font-weight: 400; line-height: 1.25; }
+.analysis-option > summary small { display: block; color: var(--muted); font-family: var(--font-mono); font-size: .75rem; margin-top: .35rem; }
+.analysis-body { padding: 0 .25rem 1.5rem; max-width: 680px; min-width: 0; }
+.analysis-body p { font-size: var(--text-body); line-height: 1.6; color: var(--ink); margin: .75rem 0; overflow-wrap: anywhere; }
+.analysis-example { border: 1px solid var(--rule); padding: 1rem; background: var(--canvas); }
+.analysis-example .label { display: block; margin-bottom: .5rem; }
+.analysis-copy { min-height: 48px; width: 100%; justify-content: center; background: var(--ink); color: var(--paper); font-size: .75rem; white-space: normal; }
+.analysis-copy:disabled { opacity: .5; cursor: wait; }
+.analysis-services { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+.analysis-services a { border: 1px solid var(--rule); padding: .65rem .9rem; min-height: 44px; display: inline-flex; align-items: center; color: var(--ink); }
+.analysis-full { border-top: 1px solid var(--rule); margin-top: 1rem; }
+.analysis-full > summary { cursor: pointer; padding: .8rem 0; color: var(--ink); font-size: 1rem; }
+.analysis-full .instruction-pre { background: var(--paper-dark); max-height: none; overflow-wrap: anywhere; }
+.analysis-body a, .analysis-picker .tip-box a { text-decoration: underline; text-underline-offset: 3px; }
+.analysis-status:empty { display: none; }
+.analysis-option summary:focus-visible, .analysis-copy:focus-visible, .analysis-services a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 600px) {
+  .analysis-picker { padding: 2rem 1.25rem 3rem; }
+  .analysis-options { margin-top: 1.25rem; }
+  .analysis-option > summary { padding: 1rem 0; }
+  .analysis-body { padding-inline: 0; }
+  .analysis-full .instruction-pre { padding: 1rem .75rem; }
+}
