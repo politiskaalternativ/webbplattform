@@ -24,7 +24,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Mono:wght@300;400;500&display=swap">
   <link rel="stylesheet" href="src/styles/global.css">
   <link rel="stylesheet" href="src/styles/detail-dialog.css">
-  <link rel="stylesheet" href="src/styles/ideologikarta.css">
+  <link rel="stylesheet" href="src/styles/ideologikarta.css?v=3b3d0dd33ca5">
 </head>
 <body>
 
@@ -91,10 +91,10 @@
       <div class="map-scroll-wrap anim-fade-up" style="animation-delay:0.28s">
         <svg class="ideology-map" viewBox="0 0 1000 950"
              xmlns="http://www.w3.org/2000/svg"
-             role="img" aria-labelledby="map-svg-title map-svg-desc"
+             role="group" aria-labelledby="map-svg-title" aria-describedby="map-svg-desc"
              id="ideologyMapSvg">
           <title id="map-svg-title">Ideologisk karta — Politiska Alternativ</title>
-          <desc id="map-svg-desc">Tvådimensionell ideologisk karta. Klicka på prickarna för information om varje ideologi.</desc>
+          <desc id="map-svg-desc">Tvådimensionell ideologisk karta. De skuggade områdena visar möjliga placeringar och punkterna visar representativa placeringar. Välj en ideologi för att öppna dess fördjupning.</desc>
 
           <defs>
             <filter id="dot-shadow" x="-40%" y="-40%" width="180%" height="180%">
@@ -161,12 +161,14 @@
           </g>
 
           <!-- Dots rendered by JS -->
-          <g id="ideologyMapDots" filter="url(#dot-shadow)"></g>
+          <g id="ideologyMapRanges" filter="url(#dot-shadow)"></g>
+          <g id="ideologyMapLabels" aria-hidden="true"></g>
+          <g id="ideologyMapDots" aria-hidden="true" filter="url(#dot-shadow)"></g>
 
           <g class="chart-footer-layer">
             <line x1="100" y1="895" x2="900" y2="895" class="divider"/>
-            <text x="140" y="913" class="note-text">Not: Kartorna är konceptuella visualiseringar. Ideologier varierar historiskt och kan placeras annorlunda beroende på definition, epok och nationell kontext.</text>
-            <text x="140" y="927" class="note-text">Fascism, nationalism, kommunism och ekologism rymmer flera historiska varianter. Nolan-, GAL–TAN och den kulturella kartan belyser andra dimensioner än den klassiska vänster–höger-axeln.</text>
+            <text x="140" y="913" class="note-text">Not: Skuggad yta = rimligt placeringsområde; liten punkt = representativ placering.</text>
+            <text x="140" y="927" class="note-text">Områdena speglar definitionsval och intern variation; de är inte statistiska konfidensintervall.</text>
           </g>
         </svg>
       </div>
@@ -268,8 +270,9 @@
 
 <script type="module">
   import { mountShell } from './src/components/shell.js';
-  import { createDetailDialog } from './src/components/detail-dialog.js';
+  import { createIdeologyDetail } from './src/components/ideology-detail.js';
   import { ideologies } from './src/lib/ideologies.js';
+  import { placementRanges } from './src/components/ideology-uncertainty.js?v=c9c6631d1ef2';
   import { tagMap } from './src/lib/ideology-tags.js';
 
   mountShell('ideologikarta.html');
@@ -414,17 +417,11 @@
   let currentFilter  = 'all';
 
   // ── DOM refs ───────────────────────────────────────────────────────────────
-  const mapDots       = document.getElementById('ideologyMapDots');
-  const overlay       = document.getElementById('detailOverlay');
-  const panel         = document.getElementById('detailPanel');
-  const detailContent = document.getElementById('detailContent');
-  const closeBtn      = document.getElementById('detailClose');
-  const detailDialog = createDetailDialog({
-    overlay,
-    panel,
-    content: detailContent,
-    closeButton: closeBtn,
-  });
+  const svgNS = 'http://www.w3.org/2000/svg';
+  const mapRanges = document.getElementById('ideologyMapRanges');
+  const mapLabels = document.getElementById('ideologyMapLabels');
+  const mapDots = document.getElementById('ideologyMapDots');
+  const openDetail = createIdeologyDetail({ href: 'bibliotek.html', label: 'Se i biblioteket' });
 
   // SVG text nodes
   const svgTitle   = document.getElementById('svgTitle');
@@ -443,7 +440,9 @@
   // ── Render dots ────────────────────────────────────────────────────────────
   function renderDots(compassKey, filter) {
     const compass = compasses[compassKey];
-    mapDots.innerHTML = '';
+    mapRanges.replaceChildren();
+    mapLabels.replaceChildren();
+    mapDots.replaceChildren();
 
     ideologies.forEach((ideo, i) => {
       const pos  = compass.positions[ideo.id];
@@ -451,34 +450,61 @@
       const tags = tagMap[ideo.id] || [];
       if (filter !== 'all' && !tags.includes(filter)) return;
 
-      const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+      const [rx, ry] = placementRanges[compassKey][ideo.id] || [10, 10];
+      const name = pos.label || ideo.label;
+      const range = document.createElementNS(svgNS, 'ellipse');
+      range.setAttribute('class', 'map-range');
+      range.setAttribute('cx', pos.x);
+      range.setAttribute('cy', pos.y);
+      range.setAttribute('rx', rx);
+      range.setAttribute('ry', ry);
+      range.setAttribute('fill', pos.color);
+      range.setAttribute('stroke', pos.color);
+      range.setAttribute('role', 'button');
+      range.setAttribute('tabindex', '0');
+      range.setAttribute('aria-haspopup', 'dialog');
+      range.setAttribute('aria-label', `Läs mer om ${name}`);
+
+      const open = () => openDetail(ideo, range);
+      range.addEventListener('click', open);
+      range.addEventListener('keydown', event => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          open();
+        }
+      });
+      mapRanges.appendChild(range);
+
+      // Keep the center and label selectable even where several ranges overlap.
+      const g = document.createElementNS(svgNS, 'g');
       g.setAttribute('class', 'map-point');
       g.style.setProperty('--point-delay', `${i * 0.055}s`);
+      g.addEventListener('click', open);
 
-      const dot = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-      dot.setAttribute('cx', pos.x);
-      dot.setAttribute('cy', pos.y);
-      dot.setAttribute('r', '10');
-      dot.setAttribute('fill', pos.color);
-      dot.setAttribute('class', 'map-dot');
-      dot.setAttribute('role', 'button');
-      dot.setAttribute('tabindex', '0');
-      dot.setAttribute('aria-label', `Öppna information om ${ideo.label}`);
+      const target = document.createElementNS(svgNS, 'circle');
+      target.setAttribute('cx', pos.x);
+      target.setAttribute('cy', pos.y);
+      target.setAttribute('r', 12);
+      target.setAttribute('fill', 'transparent');
 
-      const lbl = document.createElementNS('http://www.w3.org/2000/svg', 'text');
-      lbl.setAttribute('x', pos.x);
-      lbl.setAttribute('y', pos.y - 17);
-      lbl.setAttribute('text-anchor', 'middle');
-      lbl.setAttribute('class', 'point-label');
-      lbl.textContent = pos.label || ideo.label;
+      const center = document.createElementNS(svgNS, 'circle');
+      center.setAttribute('cx', pos.x);
+      center.setAttribute('cy', pos.y);
+      center.setAttribute('r', 3.5);
+      center.setAttribute('fill', pos.color);
+      center.setAttribute('class', 'map-center');
 
-      const open = () => openDetail(ideo, dot);
-      dot.addEventListener('click', open);
-      dot.addEventListener('keydown', e => {
-        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
-      });
+      const label = document.createElementNS(svgNS, 'text');
+      label.setAttribute('x', pos.x);
+      label.setAttribute('y', pos.y - ry - 8);
+      label.setAttribute('text-anchor', 'middle');
+      label.setAttribute('class', 'point-label map-point');
+      label.style.setProperty('--point-delay', `${i * 0.055}s`);
+      label.textContent = name;
 
-      g.append(dot, lbl);
+      label.addEventListener('click', open);
+      mapLabels.appendChild(label);
+      g.append(target, center);
       mapDots.appendChild(g);
     });
   }
@@ -511,50 +537,6 @@
       btn.classList.toggle('active', active);
       btn.setAttribute('aria-selected', String(active));
     });
-  }
-
-  // ── Detail panel ───────────────────────────────────────────────────────────
-  function openDetail(ideo, trigger) {
-    detailContent.innerHTML = `
-      <div class="dp-header" style="--accent-color:${ideo.color}">
-        <div class="dp-accent-bar"></div>
-        <div class="dp-header-body">
-          <span class="dp-era">${ideo.era}</span>
-          <h2>${ideo.label}</h2>
-          <p class="dp-tagline">${ideo.tagline}</p>
-        </div>
-      </div>
-      <div class="dp-body">
-        <div class="dp-section">
-          <h3>Grundprinciper</h3>
-          <ul class="dp-list">
-            ${ideo.core.map(c => `<li>${c}</li>`).join('')}
-          </ul>
-        </div>
-        <div class="dp-section">
-          <h3>Syn på staten</h3>
-          <p>${ideo.stateSyn}</p>
-        </div>
-        <div class="dp-section">
-          <h3>Ekonomiskt system</h3>
-          <p>${ideo.ekonomi}</p>
-        </div>
-        <div class="dp-section">
-          <h3>Centrala tänkare</h3>
-          <div class="dp-thinkers">
-            ${ideo.tänkare.map(t => `<span class="dp-thinker">${t}</span>`).join('')}
-          </div>
-        </div>
-        <div class="dp-section dp-tension">
-          <h3>Intern spänning</h3>
-          <p>${ideo.spänningar}</p>
-        </div>
-        <div class="dp-action">
-          <a href="bibliotek.html" class="btn btn-dark">Se i biblioteket</a>
-        </div>
-      </div>
-    `;
-    detailDialog.open(trigger);
   }
 
   // ── Compass tabs ──────────────────────────────────────────────────────────

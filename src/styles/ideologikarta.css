@@ -164,20 +164,24 @@
 .ideology-map .note-text { font-family: "Courier New", monospace; font-size: 9.5px; fill: #8a7d6e; }
 .ideology-map .divider { stroke: #c9bfae; stroke-width: 1; }
 
-.map-dot {
-  cursor: pointer;
-  stroke: rgba(255,255,255,0.9);
+.map-range, .map-point { cursor: pointer; }
+
+.map-range {
+  fill-opacity: 0.14;
+  stroke-opacity: 0.38;
   stroke-width: 1.4;
-  transition: transform 0.2s ease, stroke-width 0.2s ease;
-  transform-box: fill-box;
-  transform-origin: center;
+  transition: fill-opacity .18s ease, stroke-opacity .18s ease, stroke-width .18s ease;
 }
 
-.map-dot:hover,
-.map-dot:focus-visible {
-  transform: scale(1.16);
+.map-range:hover, .map-range:focus-visible {
+  fill-opacity: 0.22;
+  stroke-opacity: 0.72;
   stroke-width: 2.2;
-  outline: none;
+}
+
+.map-center {
+  stroke: rgba(255,255,255,.9);
+  stroke-width: 1;
 }
 
 .map-point {
