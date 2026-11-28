@@ -9,11 +9,11 @@
 }
 .page-hero-inner { max-width: var(--max-w); margin: 0 auto; }
 .page-hero h1 {
-  font-size: clamp(3rem, 5vw, 5rem);
+  font-size: var(--text-hero);
   margin: 1rem 0 1.5rem;
 }
 .page-lead {
-  font-size: 1.1rem;
+  font-size: var(--text-lead);
   color: var(--muted);
   font-weight: 300;
   max-width: 56ch;
@@ -163,13 +163,13 @@
 }
 .tier-legend-inner { max-width: var(--max-w); margin: 0 auto; }
 .tier-legend-inner h2 {
-  font-size: clamp(1.6rem, 2.4vw, 2.1rem);
+  font-size: var(--text-section);
   font-weight: 300;
   margin-bottom: 0.6rem;
 }
 .tier-legend-lead {
   color: var(--muted);
-  font-size: 0.95rem;
+  font-size: var(--text-body);
   max-width: 62ch;
   line-height: 1.75;
   margin-bottom: 1.8rem;
@@ -285,13 +285,13 @@
 }
 .phil-card-tag.tier-system { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .phil-card h2 {
-  font-size: clamp(1.35rem, 2vw, 1.7rem);
+  font-size: var(--text-card-title);
   font-weight: 300;
   margin-bottom: 0.5rem;
   line-height: 1.15;
 }
 .phil-card-tagline {
-  font-size: 0.95rem;
+  font-size: var(--text-card-body);
   color: var(--muted);
   font-style: italic;
   line-height: 1.5;
@@ -522,7 +522,7 @@
 }
 .compare-inner { max-width: var(--max-w); margin: 0 auto; }
 .compare-section h2 {
-  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  font-size: var(--text-section);
   font-weight: 300;
   margin: 1rem 0 0.5rem;
 }
@@ -590,7 +590,7 @@
   text-align: center;
 }
 .compare-banner h2 {
-  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  font-size: var(--text-section);
   font-weight: 300;
   color: var(--paper);
   margin: 0.8rem 0 0.8rem;
@@ -599,7 +599,7 @@
   color: rgba(245,240,232,0.6);
   max-width: 46ch;
   margin: 0 auto 2rem;
-  font-size: 1rem;
+  font-size: var(--text-cta-body);
 }
 
 @media (max-width: 900px) {
@@ -611,3 +611,5 @@
 @media (max-width: 600px) {
   .philosophy-grid { grid-template-columns: 1fr; }
 }
+
+.page-lead { max-width: 62ch; }
