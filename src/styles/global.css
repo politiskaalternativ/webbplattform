@@ -374,3 +374,6 @@ hr.rule {
     padding: 2rem 1.5rem;
   }
 }
+
+/* Eight navigation links */
+@media (min-width: 901px) { .site-nav { padding-inline: clamp(1.5rem, 3vw, 4rem); } .nav-links { gap: clamp(.65rem, 1.5vw, 2rem); } .nav-logo { white-space: nowrap; } }

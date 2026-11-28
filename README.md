@@ -112,6 +112,7 @@ startprompt finns längst ned på [AI-analys-sidan](https://politiskaalternativ.
 | [Religion](https://politiskaalternativ.se/religion.html) | Religion, makt och demokrati: politiska påverkansformer, institutionella dimensioner, demokratiska processer, effektkedjor och öppna reflektionsfrågor. |
 | [Ekonomi](https://politiskaalternativ.se/ekonomi.html) | Visualisering och jämförelse av grundläggande ekonomiska filosofier, från planekonomi till fri marknad. |
 | [Kartor](https://politiskaalternativ.se/ideologikarta.html) | Fyra modeller för politiska likheter och skillnader. Klick på en ideologis tolkningsområde, mittpunkt eller namn öppnar samma fördjupning som i biblioteket. |
+| [AI och makt](https://politiskaalternativ.se/ai.html) | AI, ägande, kontroll, pluralism och ömsesidig granskning av modeller, med öppna reflektionsfrågor. |
 | [AI-analys](https://politiskaalternativ.se/verktyg.html) | Steg-för-steg-process för att kopiera in och använda den personliga ideologiska AI-instruktionen (se ovan), samt en kopierbar startprompt för Agent Skill-varianten som riktar sig mot AI-kodningsagenter. |
 
 ## Varför politisk neutralitet

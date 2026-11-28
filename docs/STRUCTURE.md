@@ -112,6 +112,9 @@ ideologikarta.html)
 Politisk kompass, Nolan-diagram, GAL–TAN och kulturell karta med temafilter.
 En ideologis yta, mittpunkt och namn öppnar en gemensam detaljpanel med biblioteket.
 
+### ai.html
+Page hero → Tillgång, ägande och inflytande → Centralt kontrollerade och öppna distribuerade modeller → Pluralism → Ömsesidig granskning → Effektkedjor → Reflektion → Nästa steg-CTA (till verktyg.html). Kartorna länkar vidare till ai.html.
+
 ### verktyg.html
 Page hero → Process (steg med kopierbar AI-instruktion) → AI-tjänster →
 Agent Skill (kopierbar startprompt för AI-kodningsagenter) → FAQ (mörk)
