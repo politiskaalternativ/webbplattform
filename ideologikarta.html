@@ -45,23 +45,23 @@
       <!-- Compass tabs -->
       <div class="compass-switcher anim-fade-up" style="animation-delay:0.36s"
            role="tablist" aria-label="Välj ideologisk kompass" id="compassSwitcher">
-        <button class="compass-tab active" data-compass="politisk"
-                role="tab" aria-selected="true" aria-controls="compassMap">
+        <button class="compass-tab active" id="compass-tab-politisk" data-compass="politisk"
+                type="button" role="tab" tabindex="0" aria-selected="true" aria-controls="compassMap">
           <span class="compass-tab__name">Politisk Kompass</span>
           <span class="compass-tab__badge">Klassisk</span>
         </button>
-        <button class="compass-tab" data-compass="nolan"
-                role="tab" aria-selected="false" aria-controls="compassMap">
+        <button class="compass-tab" id="compass-tab-nolan" data-compass="nolan"
+                type="button" role="tab" tabindex="-1" aria-selected="false" aria-controls="compassMap">
           <span class="compass-tab__name">Nolan-diagrammet</span>
           <span class="compass-tab__badge">1970-tal</span>
         </button>
-        <button class="compass-tab" data-compass="kulturell"
-                role="tab" aria-selected="false" aria-controls="compassMap">
+        <button class="compass-tab" id="compass-tab-kulturell" data-compass="kulturell"
+                type="button" role="tab" tabindex="-1" aria-selected="false" aria-controls="compassMap">
           <span class="compass-tab__name">Kulturell karta</span>
           <span class="compass-tab__badge">Inglehart–Welzel</span>
         </button>
-        <button class="compass-tab" data-compass="gal"
-                role="tab" aria-selected="false" aria-controls="compassMap">
+        <button class="compass-tab" id="compass-tab-gal" data-compass="gal"
+                type="button" role="tab" tabindex="-1" aria-selected="false" aria-controls="compassMap">
           <span class="compass-tab__name">GAL–TAN</span>
           <span class="compass-tab__badge">Europeisk dimension</span>
         </button>
@@ -72,7 +72,7 @@
   <hr class="rule">
 
   <!-- ── Map section ── -->
-  <section class="map-section" id="compassMap" role="tabpanel">
+  <section class="map-section" id="compassMap" role="tabpanel" aria-labelledby="compass-tab-politisk">
     <div class="map-inner">
 
       <!-- Filter bar -->
@@ -526,24 +526,51 @@
     svgYBottom.textContent = c.yBottom;
   }
 
-  // ── Switch compass ──────────────────────────────────────────────────────────
-  function switchCompass(compassKey) {
-    currentCompass = compassKey;
-    updateSvgLabels(compassKey);
-    renderDots(compassKey, currentFilter);
+  // ── Compass tabs ──────────────────────────────────────────────────────────
+  const compassSwitcher = document.getElementById('compassSwitcher');
+  const compassTabs = [...compassSwitcher.querySelectorAll('.compass-tab')];
+  const compassPanel = document.getElementById('compassMap');
 
-    document.querySelectorAll('.compass-tab').forEach(btn => {
-      const active = btn.dataset.compass === compassKey;
+  function switchCompass(tab) {
+    if (currentCompass !== tab.dataset.compass) {
+      currentCompass = tab.dataset.compass;
+      updateSvgLabels(currentCompass);
+      renderDots(currentCompass, currentFilter);
+    }
+
+    compassTabs.forEach(btn => {
+      const active = btn === tab;
       btn.classList.toggle('active', active);
       btn.setAttribute('aria-selected', String(active));
+      btn.tabIndex = active ? 0 : -1;
     });
+    compassPanel.setAttribute('aria-labelledby', tab.id);
   }
 
-  // ── Compass tabs ──────────────────────────────────────────────────────────
-  document.getElementById('compassSwitcher').addEventListener('click', e => {
-    const btn = e.target.closest('.compass-tab');
-    if (!btn) return;
-    switchCompass(btn.dataset.compass);
+  compassSwitcher.addEventListener('click', e => {
+    const tab = e.target.closest('.compass-tab');
+    if (tab) switchCompass(tab);
+  });
+
+  compassSwitcher.addEventListener('keydown', e => {
+    if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+
+    const index = compassTabs.indexOf(e.target);
+    if (index === -1) return;
+
+    const count = compassTabs.length;
+    let next;
+    switch (e.key) {
+      case 'ArrowRight': next = (index + 1) % count; break;
+      case 'ArrowLeft': next = (index - 1 + count) % count; break;
+      case 'Home': next = 0; break;
+      case 'End': next = count - 1; break;
+      default: return;
+    }
+
+    e.preventDefault();
+    switchCompass(compassTabs[next]);
+    compassTabs[next].focus();
   });
 
   // ── Filter buttons ──────────────────────────────────────────────────────
