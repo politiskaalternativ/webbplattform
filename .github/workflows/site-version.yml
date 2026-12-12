@@ -1,4 +1,4 @@
-name: AI page version
+name: Website version
 on:
   pull_request:
   push:
@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   verify-site-version:
-    name: Verify AI page version
+    name: Verify website version
     runs-on: ubuntu-latest
     steps:
       - name: Checkout

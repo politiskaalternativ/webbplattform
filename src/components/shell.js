@@ -52,6 +52,7 @@ export function renderFooter() {
     <footer class="site-footer" role="contentinfo">
       <span>© 2026 Politiska Alternativ</span>
       <span>Politiskt obunden kunskapsplattform</span>
+      <span>Version <time id="site-version" datetime="2026-12-12T12:26Z">2026-12-12 12:26 UTC</time></span>
     </footer>
   `;
 }

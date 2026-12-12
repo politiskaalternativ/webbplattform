@@ -8,7 +8,7 @@ test('valid newer version and migration',()=>{
   assert.equal(verify(html(b),'old footer',now),b);
 });
 test('unchanged and older versions rejected',()=>{
-  assert.throws(()=>verify(html(a)+'<!-- uppdaterat -->',html(a),now),/nyare/);
+  assert.throws(()=>verify(html(a),html(a),now),/nyare/);
   assert.throws(()=>verify(html(a),html(b),now),/nyare/);
 });
 test('invalid calendar, format, display and duplicate version rejected',()=>{
@@ -16,7 +16,3 @@ test('invalid calendar, format, display and duplicate version rejected',()=>{
     assert.throws(()=>parse(x));
 });
 test('future version rejected',()=>assert.throws(()=>verify(html('2026-12-10T13:00Z'),html(a),now),/framtiden/));
-
-test('unchanged page can keep its version', () => {
-  assert.equal(verify(html(a), html(a), now), a);
-});
